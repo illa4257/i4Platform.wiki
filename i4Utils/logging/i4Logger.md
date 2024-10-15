@@ -8,7 +8,7 @@ import i4Utils.logger.i4Logger;
 import java.io.PrintStream;
 
 public class Main {
-    public static final i4Logger logger = new i4Logger("i4FileShare");
+    public static final i4Logger logger = new i4Logger("MyApp");
 
     public static void main(final String... args) {
         i4Logger.setParent(logger);
