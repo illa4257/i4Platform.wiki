@@ -1,5 +1,3 @@
-## i4Logger
-
 ### Example
 
 ```java
