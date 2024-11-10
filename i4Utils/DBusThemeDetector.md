@@ -1,23 +1,23 @@
-Package [i4Utils.themeDetectors](package-summary.html)
+Package [i4Utils.themeDetectors](package-summary)
 
 Class DBusThemeDetector
 =======================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Utils.themeDetectors.DBusThemeDetector
 
 All Implemented Interfaces:
 
-`[IThemeDetector](IThemeDetector.html "interface in i4Utils.themeDetectors")`
+`[IThemeDetector](IThemeDetector)`
 
 * * *
 
-public class DBusThemeDetector extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") implements [IThemeDetector](IThemeDetector.html "interface in i4Utils.themeDetectors")
+public class DBusThemeDetector extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) implements [IThemeDetector](IThemeDetector)
 
 Deprecated.
 
-I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
+I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
 
 *   Constructor Summary
     -------------------
@@ -49,7 +49,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
     
     Deprecated.
     
-    `[OS.Theme](../OS.Theme.html "enum class in i4Utils")`
+    `[OS.Theme](OS.Theme)`
     
     `[getCurrentTheme](#getCurrentTheme())()`
     
@@ -61,9 +61,9 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
     
     Deprecated.
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Constructor Details
@@ -81,13 +81,13 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
     
     *   ### getCurrentTheme
         
-        public [OS.Theme](../OS.Theme.html "enum class in i4Utils") getCurrentTheme()
+        public [OS.Theme](OS.Theme) getCurrentTheme()
         
         Deprecated.
         
         Specified by:
         
-        `[getCurrentTheme](IThemeDetector.html#getCurrentTheme())` in interface `[IThemeDetector](IThemeDetector.html "interface in i4Utils.themeDetectors")`
+        `[getCurrentTheme](IThemeDetector#getCurrentTheme())` in interface `[IThemeDetector](IThemeDetector)`
         
     *   ### canListen
         
@@ -97,7 +97,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
         
         Specified by:
         
-        `[canListen](IThemeDetector.html#canListen())` in interface `[IThemeDetector](IThemeDetector.html "interface in i4Utils.themeDetectors")`
+        `[canListen](IThemeDetector#canListen())` in interface `[IThemeDetector](IThemeDetector)`
         
     *   ### stop
         
@@ -107,4 +107,4 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
         
         Specified by:
         
-        `[stop](IThemeDetector.html#stop())` in interface `[IThemeDetector](IThemeDetector.html "interface in i4Utils.themeDetectors")`
+        `[stop](IThemeDetector#stop())` in interface `[IThemeDetector](IThemeDetector)`

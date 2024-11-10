@@ -1,15 +1,15 @@
-Package [i4Utils](package-summary.html)
+Package [i4Utils](package-summary)
 
 Class OS
 ========
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Utils.OS
 
 * * *
 
-public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 *   Nested Class Summary
     --------------------
@@ -24,7 +24,7 @@ public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/
     
     `static enum`
     
-    `[OS.Theme](OS.Theme.html "enum class in i4Utils")`
+    `[OS.Theme](OS.Theme)`
     
     Deprecated.
     
@@ -52,17 +52,17 @@ public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/
     
     `static void`
     
-    `[addThemeListener](#addThemeListener(i4Utils.Runnable1a))([Runnable1a](Runnable1a.html "interface in i4Utils")<[OS.Theme](OS.Theme.html "enum class in i4Utils")> listener)`
+    `[addThemeListener](#addThemeListener(i4Utils.Runnable1a))([Runnable1a](Runnable1a)<[OS.Theme](OS.Theme)> listener)`
     
     Deprecated.
     
     `static void`
     
-    `[fireThemeChanged](#fireThemeChanged(i4Utils.OS.Theme))([OS.Theme](OS.Theme.html "enum class in i4Utils") theme)`
+    `[fireThemeChanged](#fireThemeChanged(i4Utils.OS.Theme))([OS.Theme](OS.Theme) theme)`
     
     Deprecated.
     
-    `static [OS.Theme](OS.Theme.html "enum class in i4Utils")`
+    `static [OS.Theme](OS.Theme)`
     
     `[getCurrentTheme](#getCurrentTheme())()`
     
@@ -74,9 +74,9 @@ public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/
     
     Deprecated.
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Constructor Details
@@ -92,27 +92,27 @@ public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/
     
     *   ### fireThemeChanged
         
-        public static void fireThemeChanged([OS.Theme](OS.Theme.html "enum class in i4Utils") theme)
+        public static void fireThemeChanged([OS.Theme](OS.Theme) theme)
         
         Deprecated.
         
-        I'll move [`i4Utils.themeDetectors`](themeDetectors/package-summary.html) to `i4Framework`.
+        I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
     *   ### getCurrentTheme
         
-        public static [OS.Theme](OS.Theme.html "enum class in i4Utils") getCurrentTheme()
+        public static [OS.Theme](OS.Theme) getCurrentTheme()
         
         Deprecated.
         
-        I'll move [`i4Utils.themeDetectors`](themeDetectors/package-summary.html) to `i4Framework`.
+        I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
     *   ### addThemeListener
         
-        public static void addThemeListener([Runnable1a](Runnable1a.html "interface in i4Utils")<[OS.Theme](OS.Theme.html "enum class in i4Utils")\> listener)
+        public static void addThemeListener([Runnable1a](Runnable1a)<[OS.Theme](OS.Theme)\> listener)
         
         Deprecated.
         
-        I'll move [`i4Utils.themeDetectors`](themeDetectors/package-summary.html) to `i4Framework`.
+        I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
     *   ### removeAllThemeListeners
         
@@ -120,4 +120,4 @@ public class OS extends [Object](https://docs.oracle.com/en/java/javase/17/docs/
         
         Deprecated.
         
-        I'll move [`i4Utils.themeDetectors`](themeDetectors/package-summary.html) to `i4Framework`.
+        I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.

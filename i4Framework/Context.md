@@ -1,4 +1,4 @@
-Package [i4Framework.base](package-summary.html)
+Package [i4Framework.base](package-summary)
 
 Interface Context
 =================
@@ -18,13 +18,13 @@ public interface Context
     
     Description
     
-    `[Vector2D](Vector2D.html "class in i4Framework.base")`
+    `[Vector2D](Vector2D)`
     
     `[bounds](#bounds(char%5B%5D))(char[] string)`
     
-    `[Vector2D](Vector2D.html "class in i4Framework.base")`
+    `[Vector2D](Vector2D)`
     
-    `[bounds](#bounds(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") string)`
+    `[bounds](#bounds(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) string)`
     
     `void`
     
@@ -36,11 +36,11 @@ public interface Context
     
     `void`
     
-    `[drawString](#drawString(java.lang.String,float,float))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") str, float x, float y)`
+    `[drawString](#drawString(java.lang.String,float,float))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) str, float x, float y)`
     
     `void`
     
-    `[setColor](#setColor(i4Framework.base.Color))([Color](Color.html "class in i4Framework.base") color)`
+    `[setColor](#setColor(i4Framework.base.Color))([Color](Color) color)`
     
 
 *   Method Details
@@ -48,15 +48,15 @@ public interface Context
     
     *   ### bounds
         
-        [Vector2D](Vector2D.html "class in i4Framework.base") bounds([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") string)
+        [Vector2D](Vector2D) bounds([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) string)
         
     *   ### bounds
         
-        [Vector2D](Vector2D.html "class in i4Framework.base") bounds(char\[\] string)
+        [Vector2D](Vector2D) bounds(char\[\] string)
         
     *   ### setColor
         
-        void setColor([Color](Color.html "class in i4Framework.base") color)
+        void setColor([Color](Color) color)
         
     *   ### drawRect
         
@@ -64,7 +64,7 @@ public interface Context
         
     *   ### drawString
         
-        void drawString([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") str, float x, float y)
+        void drawString([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) str, float x, float y)
         
     *   ### drawString
         

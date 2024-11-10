@@ -1,4 +1,4 @@
-Package [i4Utils](package-summary.html)
+Package [i4Utils](package-summary)
 
 Interface IDestructor
 =====================

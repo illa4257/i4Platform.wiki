@@ -1,15 +1,15 @@
-Package [i4Utils.web](package-summary.html)
+Package [i4Utils.web](package-summary)
 
 Class i4URI
 ===========
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Utils.web.i4URI
 
 * * *
 
-public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 *   Field Summary
     -------------
@@ -22,11 +22,11 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     Description
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[domain](#domain)`
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[path](#path)`
     
@@ -34,7 +34,7 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     `[port](#port)`
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[scheme](#scheme)`
     
@@ -51,17 +51,17 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     Description
     
-    `[i4URI](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") uri)`
+    `[i4URI](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) uri)`
     
-    `[i4URI](#%3Cinit%3E(java.lang.String,char%5B%5D%5B%5D,java.lang.String,int,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, char[][] userInfo, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)`
+    `[i4URI](#%3Cinit%3E(java.lang.String,char%5B%5D%5B%5D,java.lang.String,int,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, char[][] userInfo, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)`
     
-    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") uri, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") defaultScheme)`
+    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) uri, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) defaultScheme)`
     
-    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String,int,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)`
+    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String,int,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)`
     
-    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)`
+    `[i4URI](#%3Cinit%3E(java.lang.String,java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)`
     
-    `[i4URI](#%3Cinit%3E(java.net.URI))([URI](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URI.html "class or interface in java.net") uri)`
+    `[i4URI](#%3Cinit%3E(java.net.URI))([URI](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URI.html) uri)`
     
 *   Method Summary
     --------------
@@ -76,19 +76,19 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     `boolean`
     
-    `[equals](#equals(java.lang.Object))([Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") o)`
+    `[equals](#equals(java.lang.Object))([Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) o)`
     
     `int`
     
     `[hashCode](#hashCode())()`
     
-    `[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[toString](#toString())()`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -100,15 +100,15 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
         
     *   ### scheme
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme
         
     *   ### domain
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain
         
     *   ### path
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path
         
     *   ### userInfo
         
@@ -120,27 +120,27 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     *   ### i4URI
         
-        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, char\[\]\[\] userInfo, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)
+        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, char\[\]\[\] userInfo, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)
         
     *   ### i4URI
         
-        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)
+        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)
         
     *   ### i4URI
         
-        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") domain, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") path)
+        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) scheme, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) domain, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) path)
         
     *   ### i4URI
         
-        public i4URI([URI](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URI.html "class or interface in java.net") uri)
+        public i4URI([URI](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/URI.html) uri)
         
     *   ### i4URI
         
-        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") uri, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") defaultScheme)
+        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) uri, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) defaultScheme)
         
     *   ### i4URI
         
-        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") uri)
+        public i4URI([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) uri)
         
     
 *   Method Details
@@ -148,11 +148,11 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     *   ### equals
         
-        public boolean equals([Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") o)
+        public boolean equals([Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) o)
         
         Overrides:
         
-        `[equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang")` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+        `[equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object))` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`
         
     *   ### hashCode
         
@@ -160,12 +160,12 @@ public class i4URI extends [Object](https://docs.oracle.com/en/java/javase/17/do
         
         Overrides:
         
-        `[hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang")` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+        `[hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode())` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`
         
     *   ### toString
         
-        public [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") toString()
+        public [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) toString()
         
         Overrides:
         
-        `[toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang")` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+        `[toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString())` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`

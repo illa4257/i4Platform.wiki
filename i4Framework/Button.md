@@ -1,11 +1,11 @@
-Package [i4Framework.base.components](package-summary.html)
+Package [i4Framework.base.components](package-summary)
 
 Class Button
 ============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.components.Component](Component.html "class in i4Framework.base.components")
+[i4Framework.base.components.Component](Component)
 
 i4Framework.base.components.Button
 
@@ -15,14 +15,14 @@ All Implemented Interfaces:
 
 * * *
 
-public class Button extends [Component](Component.html "class in i4Framework.base.components")
+public class Button extends [Component](Component)
 
 *   Field Summary
     -------------
     
-    ### Fields inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Fields inherited from class i4Framework.base.components.[Component](Component)
     
-    `[endX](Component.html#endX), [endY](Component.html#endY), [height](Component.html#height), [startX](Component.html#startX), [startY](Component.html#startY), [width](Component.html#width)`
+    `[endX](Component#endX), [endY](Component#endY), [height](Component#height), [startX](Component#startX), [startY](Component#startY), [width](Component#width)`
     
 *   Constructor Summary
     -------------------
@@ -35,7 +35,7 @@ public class Button extends [Component](Component.html "class in i4Framework.bas
     
     `[Button](#%3Cinit%3E())()`
     
-    `[Button](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") text)`
+    `[Button](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) text)`
     
 *   Method Summary
     --------------
@@ -50,31 +50,31 @@ public class Button extends [Component](Component.html "class in i4Framework.bas
     
     `void`
     
-    `[paint](#paint(i4Framework.base.Context))([Context](../Context.html "interface in i4Framework.base") ctx)`
+    `[paint](#paint(i4Framework.base.Context))([Context](Context) ctx)`
     
     `void`
     
-    `[setBackground](#setBackground(i4Framework.base.Color))([Color](../Color.html "class in i4Framework.base") newColor)`
+    `[setBackground](#setBackground(i4Framework.base.Color))([Color](Color) newColor)`
     
     `void`
     
-    `[setForeground](#setForeground(i4Framework.base.Color))([Color](../Color.html "class in i4Framework.base") newColor)`
+    `[setForeground](#setForeground(i4Framework.base.Color))([Color](Color) newColor)`
     
     `void`
     
-    `[setHorizontalAlign](#setHorizontalAlign(i4Framework.base.HorizontalAlign))([HorizontalAlign](../HorizontalAlign.html "enum class in i4Framework.base") align)`
+    `[setHorizontalAlign](#setHorizontalAlign(i4Framework.base.HorizontalAlign))([HorizontalAlign](HorizontalAlign) align)`
     
     `void`
     
-    `[setText](#setText(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") text)`
+    `[setText](#setText(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) text)`
     
-    ### Methods inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Methods inherited from class i4Framework.base.components.[Component](Component)
     
-    `[addDirectEventListener](Component.html#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component.html#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component.html#addLinkNumber()), [decLinkNumber](Component.html#decLinkNumber()), [fire](Component.html#fire(i4Framework.base.events.Event)), [fireLater](Component.html#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component.html#getLinkNumber()), [getLocker](Component.html#getLocker()), [invokeAll](Component.html#invokeAll()), [invokeAndWait](Component.html#invokeAndWait(java.lang.Runnable)), [invokeLater](Component.html#invokeLater(java.lang.Runnable)), [isVisible](Component.html#isVisible()), [onConstruct](Component.html#onConstruct()), [onDestruct](Component.html#onDestruct()), [removeDirectEventListener](Component.html#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component.html#removeEventListener(i4Framework.base.EventListener)), [repaint](Component.html#repaint()), [setEndX](Component.html#setEndX(i4Framework.base.points.Point)), [setEndY](Component.html#setEndY(i4Framework.base.points.Point)), [setHeight](Component.html#setHeight(float)), [setLocation](Component.html#setLocation(float,float)), [setSize](Component.html#setSize(float,float)), [setStartX](Component.html#setStartX(i4Framework.base.points.Point)), [setStartY](Component.html#setStartY(i4Framework.base.points.Point)), [setVisible](Component.html#setVisible(boolean)), [setWidth](Component.html#setWidth(float)), [setX](Component.html#setX(float)), [setY](Component.html#setY(float))`
+    `[addDirectEventListener](Component#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component#addLinkNumber()), [decLinkNumber](Component#decLinkNumber()), [fire](Component#fire(i4Framework.base.events.Event)), [fireLater](Component#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component#getLinkNumber()), [getLocker](Component#getLocker()), [invokeAll](Component#invokeAll()), [invokeAndWait](Component#invokeAndWait(java.lang.Runnable)), [invokeLater](Component#invokeLater(java.lang.Runnable)), [isVisible](Component#isVisible()), [onConstruct](Component#onConstruct()), [onDestruct](Component#onDestruct()), [removeDirectEventListener](Component#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component#removeEventListener(i4Framework.base.EventListener)), [repaint](Component#repaint()), [setEndX](Component#setEndX(i4Framework.base.points.Point)), [setEndY](Component#setEndY(i4Framework.base.points.Point)), [setHeight](Component#setHeight(float)), [setLocation](Component#setLocation(float,float)), [setSize](Component#setSize(float,float)), [setStartX](Component#setStartX(i4Framework.base.points.Point)), [setStartY](Component#setStartY(i4Framework.base.points.Point)), [setVisible](Component#setVisible(boolean)), [setWidth](Component#setWidth(float)), [setX](Component#setX(float)), [setY](Component#setY(float))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
     ### Methods inherited from interface i4Utils.IDestructor
     
@@ -90,7 +90,7 @@ public class Button extends [Component](Component.html "class in i4Framework.bas
         
     *   ### Button
         
-        public Button([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") text)
+        public Button([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) text)
         
     
 *   Method Details
@@ -98,24 +98,24 @@ public class Button extends [Component](Component.html "class in i4Framework.bas
     
     *   ### setText
         
-        public void setText([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") text)
+        public void setText([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) text)
         
     *   ### setHorizontalAlign
         
-        public void setHorizontalAlign([HorizontalAlign](../HorizontalAlign.html "enum class in i4Framework.base") align)
+        public void setHorizontalAlign([HorizontalAlign](HorizontalAlign) align)
         
     *   ### setBackground
         
-        public void setBackground([Color](../Color.html "class in i4Framework.base") newColor)
+        public void setBackground([Color](Color) newColor)
         
     *   ### setForeground
         
-        public void setForeground([Color](../Color.html "class in i4Framework.base") newColor)
+        public void setForeground([Color](Color) newColor)
         
     *   ### paint
         
-        public void paint([Context](../Context.html "interface in i4Framework.base") ctx)
+        public void paint([Context](Context) ctx)
         
         Overrides:
         
-        `[paint](Component.html#paint(i4Framework.base.Context))` in class `[Component](Component.html "class in i4Framework.base.components")`
+        `[paint](Component#paint(i4Framework.base.Context))` in class `[Component](Component)`

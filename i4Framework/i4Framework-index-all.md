@@ -2,626 +2,626 @@ Index
 =====
 
 [A](#I:A) [B](#I:B) [C](#I:C) [D](#I:D) [E](#I:E) [F](#I:F) [G](#I:G) [H](#I:H) [I](#I:I) [L](#I:L) [M](#I:M) [N](#I:N) [O](#I:O) [P](#I:P) [R](#I:R) [S](#I:S) [T](#I:T) [U](#I:U) [V](#I:V) [W](#I:W) [X](#I:X) [Y](#I:Y) [Z](#I:Z)  
-[All Classes and Interfaces](allclasses-index.html)|[All Packages](allpackages-index.html)|[Constant Field Values](constant-values.html)
+[All Classes and Interfaces](allclasses-index)|[All Packages](allpackages-index)|[Constant Field Values](constant-values)
 
 A
 -
 
-[ActionEvent](i4Framework/base/events/input/ActionEvent.html "class in i4Framework.base.events.input") - Class in [i4Framework.base.events.input](i4Framework/base/events/input/package-summary.html)
+[ActionEvent](ActionEvent) - Class in [i4Framework.base.events.input](package-summary)
 
-[ActionEvent()](i4Framework/base/events/input/ActionEvent.html#%3Cinit%3E()) - Constructor for class i4Framework.base.events.input.[ActionEvent](i4Framework/base/events/input/ActionEvent.html "class in i4Framework.base.events.input")
+[ActionEvent()](ActionEvent#%3Cinit%3E()) - Constructor for class i4Framework.base.events.input.[ActionEvent](ActionEvent)
 
-[add(Component)](i4Framework/base/components/Container.html#add(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[add(Component)](Container#add(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](Container)
 
-[AddComponentEvent](i4Framework/base/events/components/AddComponentEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[AddComponentEvent](AddComponentEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[AddComponentEvent(Container, Component)](i4Framework/base/events/components/AddComponentEvent.html#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[AddComponentEvent](i4Framework/base/events/components/AddComponentEvent.html "class in i4Framework.base.events.components")
+[AddComponentEvent(Container, Component)](AddComponentEvent#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[AddComponentEvent](AddComponentEvent)
 
-[addDirectEventListener(Class<T>, EventListener<T>)](i4Framework/base/components/Component.html#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[addDirectEventListener(Class<T>, EventListener<T>)](Component#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](Component)
 
-[addEventListener(Class<T>, EventListener<T>)](i4Framework/base/components/Component.html#addEventListener(java.lang.Class,i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[addEventListener(Class<T>, EventListener<T>)](Component#addEventListener(java.lang.Class,i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](Component)
 
-[addLinkNumber()](i4Framework/base/components/Component.html#addLinkNumber()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[addLinkNumber()](Component#addLinkNumber()) - Method in class i4Framework.base.components.[Component](Component)
 
-[addLinkNumber()](i4Framework/base/points/Point.html#addLinkNumber()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[addLinkNumber()](Point#addLinkNumber()) - Method in class i4Framework.base.points.[Point](Point)
 
-[alpha](i4Framework/base/Color.html#alpha) - Variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[alpha](Color#alpha) - Variable in class i4Framework.base.[Color](Color)
 
-[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base") - Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[ATexture](ATexture) - Class in [i4Framework.base](package-summary)
 
-[ATexture(int, int)](i4Framework/base/ATexture.html#%3Cinit%3E(int,int)) - Constructor for class i4Framework.base.[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base")
+[ATexture(int, int)](ATexture#%3Cinit%3E(int,int)) - Constructor for class i4Framework.base.[ATexture](ATexture)
 
 B
 -
 
-[BLACK](i4Framework/base/Color.html#BLACK) - Static variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[BLACK](Color#BLACK) - Static variable in class i4Framework.base.[Color](Color)
 
-[blue](i4Framework/base/Color.html#blue) - Variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[blue](Color#blue) - Variable in class i4Framework.base.[Color](Color)
 
-[bounds(char\[\])](i4Framework/base/Context.html#bounds(char%5B%5D)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[bounds(char\[\])](Context#bounds(char%5B%5D)) - Method in interface i4Framework.base.[Context](Context)
 
-[bounds(String)](i4Framework/base/Context.html#bounds(java.lang.String)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[bounds(String)](Context#bounds(java.lang.String)) - Method in interface i4Framework.base.[Context](Context)
 
-[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[Button](Button) - Class in [i4Framework.base.components](package-summary)
 
-[Button()](i4Framework/base/components/Button.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
+[Button()](Button#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Button](Button)
 
-[Button(String)](i4Framework/base/components/Button.html#%3Cinit%3E(java.lang.String)) - Constructor for class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
+[Button(String)](Button#%3Cinit%3E(java.lang.String)) - Constructor for class i4Framework.base.components.[Button](Button)
 
 C
 -
 
-[calc()](i4Framework/base/points/Point.html#calc()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[calc()](Point#calc()) - Method in class i4Framework.base.points.[Point](Point)
 
-[calc()](i4Framework/base/points/PointAttach.html#calc()) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[calc()](PointAttach#calc()) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[calc()](i4Framework/base/points/PointSet.html#calc()) - Method in class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[calc()](PointSet#calc()) - Method in class i4Framework.base.points.[PointSet](PointSet)
 
-[calc()](i4Framework/base/points/PointSubtract.html#calc()) - Method in class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
+[calc()](PointSubtract#calc()) - Method in class i4Framework.base.points.[PointSubtract](PointSubtract)
 
-[calcFloat()](i4Framework/base/points/Point.html#calcFloat()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[calcFloat()](Point#calcFloat()) - Method in class i4Framework.base.points.[Point](Point)
 
-[calcInt()](i4Framework/base/points/Point.html#calcInt()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[calcInt()](Point#calcInt()) - Method in class i4Framework.base.points.[Point](Point)
 
-[center()](i4Framework/base/components/Window.html#center()) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[center()](Window#center()) - Method in class i4Framework.base.components.[Window](Window)
 
-[CENTER](i4Framework/base/HorizontalAlign.html#CENTER) - Enum constant in enum class i4Framework.base.[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
+[CENTER](HorizontalAlign#CENTER) - Enum constant in enum class i4Framework.base.[HorizontalAlign](HorizontalAlign)
 
-[CenterWindowEvent](i4Framework/base/events/window/CenterWindowEvent.html "class in i4Framework.base.events.window") - Class in [i4Framework.base.events.window](i4Framework/base/events/window/package-summary.html)
+[CenterWindowEvent](CenterWindowEvent) - Class in [i4Framework.base.events.window](package-summary)
 
-[CenterWindowEvent(Window)](i4Framework/base/events/window/CenterWindowEvent.html#%3Cinit%3E(i4Framework.base.components.Window)) - Constructor for class i4Framework.base.events.window.[CenterWindowEvent](i4Framework/base/events/window/CenterWindowEvent.html "class in i4Framework.base.events.window")
+[CenterWindowEvent(Window)](CenterWindowEvent#%3Cinit%3E(i4Framework.base.components.Window)) - Constructor for class i4Framework.base.events.window.[CenterWindowEvent](CenterWindowEvent)
 
-[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window") - Class in [i4Framework.base.events.window](i4Framework/base/events/window/package-summary.html)
+[ChangeBackgroundEvent](ChangeBackgroundEvent) - Class in [i4Framework.base.events.window](package-summary)
 
-[ChangeBackgroundEvent(Component, Color)](i4Framework/base/events/window/ChangeBackgroundEvent.html#%3Cinit%3E(i4Framework.base.components.Component,i4Framework.base.Color)) - Constructor for class i4Framework.base.events.window.[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window")
+[ChangeBackgroundEvent(Component, Color)](ChangeBackgroundEvent#%3Cinit%3E(i4Framework.base.components.Component,i4Framework.base.Color)) - Constructor for class i4Framework.base.events.window.[ChangeBackgroundEvent](ChangeBackgroundEvent)
 
-[ChangePointEvent](i4Framework/base/events/components/ChangePointEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[ChangePointEvent](ChangePointEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[ChangePointEvent(Component)](i4Framework/base/events/components/ChangePointEvent.html#%3Cinit%3E(i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[ChangePointEvent](i4Framework/base/events/components/ChangePointEvent.html "class in i4Framework.base.events.components")
+[ChangePointEvent(Component)](ChangePointEvent#%3Cinit%3E(i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[ChangePointEvent](ChangePointEvent)
 
-[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[ChangeTextEvent](ChangeTextEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[ChangeTextEvent(String, String)](i4Framework/base/events/components/ChangeTextEvent.html#%3Cinit%3E(java.lang.String,java.lang.String)) - Constructor for class i4Framework.base.events.components.[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components")
+[ChangeTextEvent(String, String)](ChangeTextEvent#%3Cinit%3E(java.lang.String,java.lang.String)) - Constructor for class i4Framework.base.events.components.[ChangeTextEvent](ChangeTextEvent)
 
-[child](i4Framework/base/events/components/AddComponentEvent.html#child) - Variable in class i4Framework.base.events.components.[AddComponentEvent](i4Framework/base/events/components/AddComponentEvent.html "class in i4Framework.base.events.components")
+[child](AddComponentEvent#child) - Variable in class i4Framework.base.events.components.[AddComponentEvent](AddComponentEvent)
 
-[child](i4Framework/base/events/components/RemoveComponentEvent.html#child) - Variable in class i4Framework.base.events.components.[RemoveComponentEvent](i4Framework/base/events/components/RemoveComponentEvent.html "class in i4Framework.base.events.components")
+[child](RemoveComponentEvent#child) - Variable in class i4Framework.base.events.components.[RemoveComponentEvent](RemoveComponentEvent)
 
-[clear()](i4Framework/base/components/Container.html#clear()) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[clear()](Container#clear()) - Method in class i4Framework.base.components.[Container](Container)
 
-[Color](i4Framework/base/Color.html "class in i4Framework.base") - Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[Color](Color) - Class in [i4Framework.base](package-summary)
 
-[Color(float, float, float)](i4Framework/base/Color.html#%3Cinit%3E(float,float,float)) - Constructor for class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color(float, float, float)](Color#%3Cinit%3E(float,float,float)) - Constructor for class i4Framework.base.[Color](Color)
 
-[Color(float, float, float, float)](i4Framework/base/Color.html#%3Cinit%3E(float,float,float,float)) - Constructor for class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color(float, float, float, float)](Color#%3Cinit%3E(float,float,float,float)) - Constructor for class i4Framework.base.[Color](Color)
 
-[Color(int, int, int)](i4Framework/base/Color.html#%3Cinit%3E(int,int,int)) - Constructor for class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color(int, int, int)](Color#%3Cinit%3E(int,int,int)) - Constructor for class i4Framework.base.[Color](Color)
 
-[Color(int, int, int, int)](i4Framework/base/Color.html#%3Cinit%3E(int,int,int,int)) - Constructor for class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color(int, int, int, int)](Color#%3Cinit%3E(int,int,int,int)) - Constructor for class i4Framework.base.[Color](Color)
 
-[Color(Color)](i4Framework/base/Color.html#%3Cinit%3E(java.awt.Color)) - Constructor for class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color(Color)](Color#%3Cinit%3E(java.awt.Color)) - Constructor for class i4Framework.base.[Color](Color)
 
-[combine(SingleEvent)](i4Framework/base/events/components/ChangePointEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[ChangePointEvent](i4Framework/base/events/components/ChangePointEvent.html "class in i4Framework.base.events.components")
+[combine(SingleEvent)](ChangePointEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[ChangePointEvent](ChangePointEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/components/ChangeTextEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components")
+[combine(SingleEvent)](ChangeTextEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[ChangeTextEvent](ChangeTextEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/components/RecalculateEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[RecalculateEvent](i4Framework/base/events/components/RecalculateEvent.html "class in i4Framework.base.events.components")
+[combine(SingleEvent)](RecalculateEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[RecalculateEvent](RecalculateEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/components/RepaintEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[RepaintEvent](i4Framework/base/events/components/RepaintEvent.html "class in i4Framework.base.events.components")
+[combine(SingleEvent)](RepaintEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.components.[RepaintEvent](RepaintEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/SingleEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.[SingleEvent](i4Framework/base/events/SingleEvent.html "class in i4Framework.base.events")
+[combine(SingleEvent)](SingleEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.[SingleEvent](SingleEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/VisibleEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.[VisibleEvent](i4Framework/base/events/VisibleEvent.html "class in i4Framework.base.events")
+[combine(SingleEvent)](VisibleEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.[VisibleEvent](VisibleEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/window/CenterWindowEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.window.[CenterWindowEvent](i4Framework/base/events/window/CenterWindowEvent.html "class in i4Framework.base.events.window")
+[combine(SingleEvent)](CenterWindowEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.window.[CenterWindowEvent](CenterWindowEvent)
 
-[combine(SingleEvent)](i4Framework/base/events/window/ChangeBackgroundEvent.html#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.window.[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window")
+[combine(SingleEvent)](ChangeBackgroundEvent#combine(i4Framework.base.events.SingleEvent)) - Method in class i4Framework.base.events.window.[ChangeBackgroundEvent](ChangeBackgroundEvent)
 
-[component](i4Framework/base/events/components/ChangePointEvent.html#component) - Variable in class i4Framework.base.events.components.[ChangePointEvent](i4Framework/base/events/components/ChangePointEvent.html "class in i4Framework.base.events.components")
+[component](ChangePointEvent#component) - Variable in class i4Framework.base.events.components.[ChangePointEvent](ChangePointEvent)
 
-[component](i4Framework/base/events/window/ChangeBackgroundEvent.html#component) - Variable in class i4Framework.base.events.window.[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window")
+[component](ChangeBackgroundEvent#component) - Variable in class i4Framework.base.events.window.[ChangeBackgroundEvent](ChangeBackgroundEvent)
 
-[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[Component](Component) - Class in [i4Framework.base.components](package-summary)
 
-[Component()](i4Framework/base/components/Component.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[Component()](Component#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Component](Component)
 
-[confirm](i4Framework/base/components/FileChooser.html#confirm) - Variable in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
-
-Deprecated.
-
-[container](i4Framework/base/components/FileChooser.html#container) - Variable in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[confirm](FileChooser#confirm) - Variable in class i4Framework.base.components.[FileChooser](FileChooser)
 
 Deprecated.
 
-[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[container](FileChooser#container) - Variable in class i4Framework.base.components.[FileChooser](FileChooser)
 
-[Container()](i4Framework/base/components/Container.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+Deprecated.
 
-[contains(Component)](i4Framework/base/components/Container.html#contains(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[Container](Container) - Class in [i4Framework.base.components](package-summary)
 
-[Context](i4Framework/base/Context.html "interface in i4Framework.base") - Interface in [i4Framework.base](i4Framework/base/package-summary.html)
+[Container()](Container#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Container](Container)
+
+[contains(Component)](Container#contains(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](Container)
+
+[Context](Context) - Interface in [i4Framework.base](package-summary)
 
 D
 -
 
-[decLinkNumber()](i4Framework/base/components/Component.html#decLinkNumber()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[decLinkNumber()](Component#decLinkNumber()) - Method in class i4Framework.base.components.[Component](Component)
 
-[decLinkNumber()](i4Framework/base/points/Point.html#decLinkNumber()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[decLinkNumber()](Point#decLinkNumber()) - Method in class i4Framework.base.points.[Point](Point)
 
-[delta](i4Framework/base/components/ScrollBar.ScrollEvent.html#delta) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components")
+[delta](ScrollBar.ScrollEvent#delta) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent)
 
-[dispose()](i4Framework/base/ATexture.html#dispose()) - Method in class i4Framework.base.[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base")
+[dispose()](ATexture#dispose()) - Method in class i4Framework.base.[ATexture](ATexture)
 
-[dispose()](i4Framework/base/FrameworkWindow.html#dispose()) - Method in interface i4Framework.base.[FrameworkWindow](i4Framework/base/FrameworkWindow.html "interface in i4Framework.base")
+[dispose()](FrameworkWindow#dispose()) - Method in interface i4Framework.base.[FrameworkWindow](FrameworkWindow)
 
-[drawRect(float, float, float, float)](i4Framework/base/Context.html#drawRect(float,float,float,float)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[drawRect(float, float, float, float)](Context#drawRect(float,float,float,float)) - Method in interface i4Framework.base.[Context](Context)
 
-[drawString(char\[\], float, float)](i4Framework/base/Context.html#drawString(char%5B%5D,float,float)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[drawString(char\[\], float, float)](Context#drawString(char%5B%5D,float,float)) - Method in interface i4Framework.base.[Context](Context)
 
-[drawString(String, float, float)](i4Framework/base/Context.html#drawString(java.lang.String,float,float)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[drawString(String, float, float)](Context#drawString(java.lang.String,float,float)) - Method in interface i4Framework.base.[Context](Context)
 
 E
 -
 
-[endX](i4Framework/base/components/Component.html#endX) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[endX](Component#endX) - Variable in class i4Framework.base.components.[Component](Component)
 
-[endY](i4Framework/base/components/Component.html#endY) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[endY](Component#endY) - Variable in class i4Framework.base.components.[Component](Component)
 
-[Event](i4Framework/base/events/Event.html "class in i4Framework.base.events") - Class in [i4Framework.base.events](i4Framework/base/events/package-summary.html)
+[Event](Event) - Class in [i4Framework.base.events](package-summary)
 
-[Event()](i4Framework/base/events/Event.html#%3Cinit%3E()) - Constructor for class i4Framework.base.events.[Event](i4Framework/base/events/Event.html "class in i4Framework.base.events")
+[Event()](Event#%3Cinit%3E()) - Constructor for class i4Framework.base.events.[Event](Event)
 
-[EventListener](i4Framework/base/EventListener.html "interface in i4Framework.base")<[T](i4Framework/base/EventListener.html "type parameter in EventListener") extends [Event](i4Framework/base/events/Event.html "class in i4Framework.base.events")\> - Interface in [i4Framework.base](i4Framework/base/package-summary.html)
+[EventListener](EventListener)<[T](EventListener) extends [Event](Event)\> - Interface in [i4Framework.base](package-summary)
 
 F
 -
 
-[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[FileChooser](FileChooser) - Class in [i4Framework.base.components](package-summary)
 
 Deprecated.
 
-[FileChooser(Framework)](i4Framework/base/components/FileChooser.html#%3Cinit%3E(i4Framework.base.Framework)) - Constructor for class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[FileChooser(Framework)](FileChooser#%3Cinit%3E(i4Framework.base.Framework)) - Constructor for class i4Framework.base.components.[FileChooser](FileChooser)
 
 Deprecated.
 
-[fire(Event)](i4Framework/base/components/Component.html#fire(i4Framework.base.events.Event)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[fire(Event)](Component#fire(i4Framework.base.events.Event)) - Method in class i4Framework.base.components.[Component](Component)
 
-[fireAll()](i4Framework/base/points/Point.html#fireAll()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[fireAll()](Point#fireAll()) - Method in class i4Framework.base.points.[Point](Point)
 
-[fireLater(Event)](i4Framework/base/components/Component.html#fireLater(i4Framework.base.events.Event)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[fireLater(Event)](Component#fireLater(i4Framework.base.events.Event)) - Method in class i4Framework.base.components.[Component](Component)
 
-[forEach(Consumer<? super Component>)](i4Framework/base/components/Container.html#forEach(java.util.function.Consumer)) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[forEach(Consumer<? super Component>)](Container#forEach(java.util.function.Consumer)) - Method in class i4Framework.base.components.[Container](Container)
 
-[framework](i4Framework/base/components/FileChooser.html#framework) - Variable in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
-
-Deprecated.
-
-[Framework](i4Framework/base/Framework.html "class in i4Framework.base") - Class in [i4Framework.base](i4Framework/base/package-summary.html)
-
-[Framework()](i4Framework/base/Framework.html#%3Cinit%3E()) - Constructor for class i4Framework.base.[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
-
-[frameworkWindow](i4Framework/base/components/FileChooser.html#frameworkWindow) - Variable in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[framework](FileChooser#framework) - Variable in class i4Framework.base.components.[FileChooser](FileChooser)
 
 Deprecated.
 
-[FrameworkWindow](i4Framework/base/FrameworkWindow.html "interface in i4Framework.base") - Interface in [i4Framework.base](i4Framework/base/package-summary.html)
+[Framework](Framework) - Class in [i4Framework.base](package-summary)
 
-[fromSize(Rectangle2D)](i4Framework/base/Vector2D.html#fromSize(java.awt.geom.Rectangle2D)) - Static method in class i4Framework.base.[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base")
+[Framework()](Framework#%3Cinit%3E()) - Constructor for class i4Framework.base.[Framework](Framework)
+
+[frameworkWindow](FileChooser#frameworkWindow) - Variable in class i4Framework.base.components.[FileChooser](FileChooser)
+
+Deprecated.
+
+[FrameworkWindow](FrameworkWindow) - Interface in [i4Framework.base](package-summary)
+
+[fromSize(Rectangle2D)](Vector2D#fromSize(java.awt.geom.Rectangle2D)) - Static method in class i4Framework.base.[Vector2D](Vector2D)
 
 G
 -
 
-[get()](i4Framework/base/points/PointSet.html#get()) - Method in class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[get()](PointSet#get()) - Method in class i4Framework.base.points.[PointSet](PointSet)
 
-[getBackground()](i4Framework/base/components/Window.html#getBackground()) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[getBackground()](Window#getBackground()) - Method in class i4Framework.base.components.[Window](Window)
 
-[getFramework()](i4Framework/base/FrameworkWindow.html#getFramework()) - Method in interface i4Framework.base.[FrameworkWindow](i4Framework/base/FrameworkWindow.html "interface in i4Framework.base")
+[getFramework()](FrameworkWindow#getFramework()) - Method in interface i4Framework.base.[FrameworkWindow](FrameworkWindow)
 
-[getLinkNumber()](i4Framework/base/components/Component.html#getLinkNumber()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[getLinkNumber()](Component#getLinkNumber()) - Method in class i4Framework.base.components.[Component](Component)
 
-[getLinkNumber()](i4Framework/base/points/Point.html#getLinkNumber()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[getLinkNumber()](Point#getLinkNumber()) - Method in class i4Framework.base.points.[Point](Point)
 
-[getLocker()](i4Framework/base/components/Component.html#getLocker()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[getLocker()](Component#getLocker()) - Method in class i4Framework.base.components.[Component](Component)
 
-[getMax()](i4Framework/base/components/ScrollBar.html#getMax()) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[getMax()](ScrollBar#getMax()) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[getMin()](i4Framework/base/components/ScrollBar.html#getMin()) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[getMin()](ScrollBar#getMin()) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[getPoint()](i4Framework/base/points/PointAttach.html#getPoint()) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[getPoint()](PointAttach#getPoint()) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[getScroll()](i4Framework/base/components/ScrollBar.html#getScroll()) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[getScroll()](ScrollBar#getScroll()) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[getTitle()](i4Framework/base/components/Window.html#getTitle()) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[getTitle()](Window#getTitle()) - Method in class i4Framework.base.components.[Window](Window)
 
-[getWindow()](i4Framework/base/FrameworkWindow.html#getWindow()) - Method in interface i4Framework.base.[FrameworkWindow](i4Framework/base/FrameworkWindow.html "interface in i4Framework.base")
+[getWindow()](FrameworkWindow#getWindow()) - Method in interface i4Framework.base.[FrameworkWindow](FrameworkWindow)
 
-[green](i4Framework/base/Color.html#green) - Variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[green](Color#green) - Variable in class i4Framework.base.[Color](Color)
 
 H
 -
 
-[hBar](i4Framework/base/components/ScrollPane.html#hBar) - Variable in class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[hBar](ScrollPane#hBar) - Variable in class i4Framework.base.components.[ScrollPane](ScrollPane)
 
-[height](i4Framework/base/ATexture.html#height) - Variable in class i4Framework.base.[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base")
+[height](ATexture#height) - Variable in class i4Framework.base.[ATexture](ATexture)
 
-[height](i4Framework/base/components/Component.html#height) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[height](Component#height) - Variable in class i4Framework.base.components.[Component](Component)
 
-[HORIZONTAL](i4Framework/base/Orientation.html#HORIZONTAL) - Enum constant in enum class i4Framework.base.[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base")
+[HORIZONTAL](Orientation#HORIZONTAL) - Enum constant in enum class i4Framework.base.[Orientation](Orientation)
 
-[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base") - Enum Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[HorizontalAlign](HorizontalAlign) - Enum Class in [i4Framework.base](package-summary)
 
 I
 -
 
-[i4Framework.base](i4Framework/base/package-summary.html) - package i4Framework.base
+[i4Framework.base](package-summary) - package i4Framework.base
 
-[i4Framework.base.components](i4Framework/base/components/package-summary.html) - package i4Framework.base.components
+[i4Framework.base.components](package-summary) - package i4Framework.base.components
 
-[i4Framework.base.events](i4Framework/base/events/package-summary.html) - package i4Framework.base.events
+[i4Framework.base.events](package-summary) - package i4Framework.base.events
 
-[i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html) - package i4Framework.base.events.components
+[i4Framework.base.events.components](package-summary) - package i4Framework.base.events.components
 
-[i4Framework.base.events.input](i4Framework/base/events/input/package-summary.html) - package i4Framework.base.events.input
+[i4Framework.base.events.input](package-summary) - package i4Framework.base.events.input
 
-[i4Framework.base.events.window](i4Framework/base/events/window/package-summary.html) - package i4Framework.base.events.window
+[i4Framework.base.events.window](package-summary) - package i4Framework.base.events.window
 
-[i4Framework.base.points](i4Framework/base/points/package-summary.html) - package i4Framework.base.points
+[i4Framework.base.points](package-summary) - package i4Framework.base.points
 
-[invokeAll()](i4Framework/base/components/Component.html#invokeAll()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[invokeAll()](Component#invokeAll()) - Method in class i4Framework.base.components.[Component](Component)
 
-[invokeAll()](i4Framework/base/components/Container.html#invokeAll()) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[invokeAll()](Container#invokeAll()) - Method in class i4Framework.base.components.[Container](Container)
 
-[invokeAndWait(Runnable)](i4Framework/base/components/Component.html#invokeAndWait(java.lang.Runnable)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[invokeAndWait(Runnable)](Component#invokeAndWait(java.lang.Runnable)) - Method in class i4Framework.base.components.[Component](Component)
 
-[invokeLater(Runnable)](i4Framework/base/components/Component.html#invokeLater(java.lang.Runnable)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[invokeLater(Runnable)](Component#invokeLater(java.lang.Runnable)) - Method in class i4Framework.base.components.[Component](Component)
 
-[isThread(Component)](i4Framework/base/Framework.html#isThread(i4Framework.base.components.Component)) - Static method in class i4Framework.base.[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
+[isThread(Component)](Framework#isThread(i4Framework.base.components.Component)) - Static method in class i4Framework.base.[Framework](Framework)
 
-[isUIThread(Component)](i4Framework/base/Framework.html#isUIThread(i4Framework.base.components.Component)) - Method in class i4Framework.base.[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
+[isUIThread(Component)](Framework#isUIThread(i4Framework.base.components.Component)) - Method in class i4Framework.base.[Framework](Framework)
 
-[isVisible()](i4Framework/base/components/Component.html#isVisible()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[isVisible()](Component#isVisible()) - Method in class i4Framework.base.components.[Component](Component)
 
-[iterator()](i4Framework/base/components/Container.html#iterator()) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[iterator()](Container#iterator()) - Method in class i4Framework.base.components.[Container](Container)
 
 L
 -
 
-[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[Label](Label) - Class in [i4Framework.base.components](package-summary)
 
-[Label()](i4Framework/base/components/Label.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
+[Label()](Label#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Label](Label)
 
-[Label(String)](i4Framework/base/components/Label.html#%3Cinit%3E(java.lang.String)) - Constructor for class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
+[Label(String)](Label#%3Cinit%3E(java.lang.String)) - Constructor for class i4Framework.base.components.[Label](Label)
 
-[LEFT](i4Framework/base/HorizontalAlign.html#LEFT) - Enum constant in enum class i4Framework.base.[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
+[LEFT](HorizontalAlign#LEFT) - Enum constant in enum class i4Framework.base.[HorizontalAlign](HorizontalAlign)
 
 M
 -
 
-[MouseScrollEvent](i4Framework/base/events/input/MouseScrollEvent.html "class in i4Framework.base.events.input") - Class in [i4Framework.base.events.input](i4Framework/base/events/input/package-summary.html)
+[MouseScrollEvent](MouseScrollEvent) - Class in [i4Framework.base.events.input](package-summary)
 
-[MouseScrollEvent(int)](i4Framework/base/events/input/MouseScrollEvent.html#%3Cinit%3E(int)) - Constructor for class i4Framework.base.events.input.[MouseScrollEvent](i4Framework/base/events/input/MouseScrollEvent.html "class in i4Framework.base.events.input")
+[MouseScrollEvent(int)](MouseScrollEvent#%3Cinit%3E(int)) - Constructor for class i4Framework.base.events.input.[MouseScrollEvent](MouseScrollEvent)
 
 N
 -
 
-[newColor](i4Framework/base/events/window/ChangeBackgroundEvent.html#newColor) - Variable in class i4Framework.base.events.window.[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window")
+[newColor](ChangeBackgroundEvent#newColor) - Variable in class i4Framework.base.events.window.[ChangeBackgroundEvent](ChangeBackgroundEvent)
 
-[newValue](i4Framework/base/components/ScrollBar.ScrollEvent.html#newValue) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components")
+[newValue](ScrollBar.ScrollEvent#newValue) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent)
 
-[newValue](i4Framework/base/events/components/ChangeTextEvent.html#newValue) - Variable in class i4Framework.base.events.components.[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components")
+[newValue](ChangeTextEvent#newValue) - Variable in class i4Framework.base.events.components.[ChangeTextEvent](ChangeTextEvent)
 
-[newWindow(Window)](i4Framework/base/Framework.html#newWindow(i4Framework.base.components.Window)) - Method in class i4Framework.base.[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
+[newWindow(Window)](Framework#newWindow(i4Framework.base.components.Window)) - Method in class i4Framework.base.[Framework](Framework)
 
 O
 -
 
-[oldValue](i4Framework/base/components/ScrollBar.ScrollEvent.html#oldValue) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components")
+[oldValue](ScrollBar.ScrollEvent#oldValue) - Variable in class i4Framework.base.components.[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent)
 
-[oldValue](i4Framework/base/events/components/ChangeTextEvent.html#oldValue) - Variable in class i4Framework.base.events.components.[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components")
+[oldValue](ChangeTextEvent#oldValue) - Variable in class i4Framework.base.events.components.[ChangeTextEvent](ChangeTextEvent)
 
-[onConstruct()](i4Framework/base/components/Component.html#onConstruct()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[onConstruct()](Component#onConstruct()) - Method in class i4Framework.base.components.[Component](Component)
 
-[onConstruct()](i4Framework/base/points/PointAttach.html#onConstruct()) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[onConstruct()](PointAttach#onConstruct()) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[onConstruct()](i4Framework/base/points/PointSet.html#onConstruct()) - Method in class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[onConstruct()](PointSet#onConstruct()) - Method in class i4Framework.base.points.[PointSet](PointSet)
 
-[onConstruct()](i4Framework/base/points/PointSubtract.html#onConstruct()) - Method in class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
+[onConstruct()](PointSubtract#onConstruct()) - Method in class i4Framework.base.points.[PointSubtract](PointSubtract)
 
-[onDestruct()](i4Framework/base/components/Component.html#onDestruct()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[onDestruct()](Component#onDestruct()) - Method in class i4Framework.base.components.[Component](Component)
 
-[onDestruct()](i4Framework/base/points/PointAttach.html#onDestruct()) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[onDestruct()](PointAttach#onDestruct()) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[onDestruct()](i4Framework/base/points/PointSet.html#onDestruct()) - Method in class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[onDestruct()](PointSet#onDestruct()) - Method in class i4Framework.base.points.[PointSet](PointSet)
 
-[onDestruct()](i4Framework/base/points/PointSubtract.html#onDestruct()) - Method in class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
+[onDestruct()](PointSubtract#onDestruct()) - Method in class i4Framework.base.points.[PointSubtract](PointSubtract)
 
-[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base") - Enum Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[Orientation](Orientation) - Enum Class in [i4Framework.base](package-summary)
 
 P
 -
 
-[paint(Context)](i4Framework/base/components/Button.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
+[paint(Context)](Button#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Button](Button)
 
-[paint(Context)](i4Framework/base/components/Component.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[paint(Context)](Component#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Component](Component)
 
-[paint(Context)](i4Framework/base/components/Label.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
+[paint(Context)](Label#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Label](Label)
 
-[paint(Context)](i4Framework/base/components/Panel.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Panel](i4Framework/base/components/Panel.html "class in i4Framework.base.components")
+[paint(Context)](Panel#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Panel](Panel)
 
-[paint(Context)](i4Framework/base/components/ScrollBar.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[paint(Context)](ScrollBar#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[paint(Context)](i4Framework/base/components/ScrollPane.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[paint(Context)](ScrollPane#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[ScrollPane](ScrollPane)
 
-[paint(Context)](i4Framework/base/components/Window.html#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[paint(Context)](Window#paint(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Window](Window)
 
-[paintComponents(Context)](i4Framework/base/components/Container.html#paintComponents(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[paintComponents(Context)](Container#paintComponents(i4Framework.base.Context)) - Method in class i4Framework.base.components.[Container](Container)
 
-[pane](i4Framework/base/components/FileChooser.html#pane) - Variable in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[pane](FileChooser#pane) - Variable in class i4Framework.base.components.[FileChooser](FileChooser)
 
 Deprecated.
 
-[Panel](i4Framework/base/components/Panel.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[Panel](Panel) - Class in [i4Framework.base.components](package-summary)
 
-[Panel()](i4Framework/base/components/Panel.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Panel](i4Framework/base/components/Panel.html "class in i4Framework.base.components")
+[Panel()](Panel#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Panel](Panel)
 
-[parent](i4Framework/base/events/components/AddComponentEvent.html#parent) - Variable in class i4Framework.base.events.components.[AddComponentEvent](i4Framework/base/events/components/AddComponentEvent.html "class in i4Framework.base.events.components")
+[parent](AddComponentEvent#parent) - Variable in class i4Framework.base.events.components.[AddComponentEvent](AddComponentEvent)
 
-[parent](i4Framework/base/events/components/RemoveComponentEvent.html#parent) - Variable in class i4Framework.base.events.components.[RemoveComponentEvent](i4Framework/base/events/components/RemoveComponentEvent.html "class in i4Framework.base.events.components")
+[parent](RemoveComponentEvent#parent) - Variable in class i4Framework.base.events.components.[RemoveComponentEvent](RemoveComponentEvent)
 
-[PERCENT](i4Framework/base/Unit.html#PERCENT) - Enum constant in enum class i4Framework.base.[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base")
+[PERCENT](Unit#PERCENT) - Enum constant in enum class i4Framework.base.[Unit](Unit)
 
-[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points") - Class in [i4Framework.base.points](i4Framework/base/points/package-summary.html)
+[Point](Point) - Class in [i4Framework.base.points](package-summary)
 
-[Point()](i4Framework/base/points/Point.html#%3Cinit%3E()) - Constructor for class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[Point()](Point#%3Cinit%3E()) - Constructor for class i4Framework.base.points.[Point](Point)
 
-[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points") - Class in [i4Framework.base.points](i4Framework/base/points/package-summary.html)
+[PointAttach](PointAttach) - Class in [i4Framework.base.points](package-summary)
 
-[PointAttach(float, Point)](i4Framework/base/points/PointAttach.html#%3Cinit%3E(float,i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[PointAttach(float, Point)](PointAttach#%3Cinit%3E(float,i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointAttach](PointAttach)
 
-[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points") - Class in [i4Framework.base.points](i4Framework/base/points/package-summary.html)
+[PointSet](PointSet) - Class in [i4Framework.base.points](package-summary)
 
-[PointSet()](i4Framework/base/points/PointSet.html#%3Cinit%3E()) - Constructor for class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[PointSet()](PointSet#%3Cinit%3E()) - Constructor for class i4Framework.base.points.[PointSet](PointSet)
 
-[PointSet(Point)](i4Framework/base/points/PointSet.html#%3Cinit%3E(i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[PointSet(Point)](PointSet#%3Cinit%3E(i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointSet](PointSet)
 
-[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points") - Class in [i4Framework.base.points](i4Framework/base/points/package-summary.html)
+[PointSubtract](PointSubtract) - Class in [i4Framework.base.points](package-summary)
 
-[PointSubtract(Point, Point)](i4Framework/base/points/PointSubtract.html#%3Cinit%3E(i4Framework.base.points.Point,i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
+[PointSubtract(Point, Point)](PointSubtract#%3Cinit%3E(i4Framework.base.points.Point,i4Framework.base.points.Point)) - Constructor for class i4Framework.base.points.[PointSubtract](PointSubtract)
 
-[PX](i4Framework/base/Unit.html#PX) - Enum constant in enum class i4Framework.base.[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base")
+[PX](Unit#PX) - Enum constant in enum class i4Framework.base.[Unit](Unit)
 
 R
 -
 
-[RecalculateEvent](i4Framework/base/events/components/RecalculateEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[RecalculateEvent](RecalculateEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[RecalculateEvent()](i4Framework/base/events/components/RecalculateEvent.html#%3Cinit%3E()) - Constructor for class i4Framework.base.events.components.[RecalculateEvent](i4Framework/base/events/components/RecalculateEvent.html "class in i4Framework.base.events.components")
+[RecalculateEvent()](RecalculateEvent#%3Cinit%3E()) - Constructor for class i4Framework.base.events.components.[RecalculateEvent](RecalculateEvent)
 
-[red](i4Framework/base/Color.html#red) - Variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[red](Color#red) - Variable in class i4Framework.base.[Color](Color)
 
-[regExp](i4Framework/base/components/Label.html#regExp) - Static variable in class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
+[regExp](Label#regExp) - Static variable in class i4Framework.base.components.[Label](Label)
 
-[registerFramework(Framework)](i4Framework/base/Framework.html#registerFramework(i4Framework.base.Framework)) - Static method in class i4Framework.base.[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
+[registerFramework(Framework)](Framework#registerFramework(i4Framework.base.Framework)) - Static method in class i4Framework.base.[Framework](Framework)
 
-[remove(Component)](i4Framework/base/components/Container.html#remove(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[remove(Component)](Container#remove(i4Framework.base.components.Component)) - Method in class i4Framework.base.components.[Container](Container)
 
-[RemoveComponentEvent](i4Framework/base/events/components/RemoveComponentEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[RemoveComponentEvent](RemoveComponentEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[RemoveComponentEvent(Container, Component)](i4Framework/base/events/components/RemoveComponentEvent.html#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[RemoveComponentEvent](i4Framework/base/events/components/RemoveComponentEvent.html "class in i4Framework.base.events.components")
+[RemoveComponentEvent(Container, Component)](RemoveComponentEvent#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component)) - Constructor for class i4Framework.base.events.components.[RemoveComponentEvent](RemoveComponentEvent)
 
-[removeDirectEventListener(EventListener<T>)](i4Framework/base/components/Component.html#removeDirectEventListener(i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[removeDirectEventListener(EventListener<T>)](Component#removeDirectEventListener(i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](Component)
 
-[removeEventListener(EventListener<T>)](i4Framework/base/components/Component.html#removeEventListener(i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[removeEventListener(EventListener<T>)](Component#removeEventListener(i4Framework.base.EventListener)) - Method in class i4Framework.base.components.[Component](Component)
 
-[repaint()](i4Framework/base/components/Component.html#repaint()) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[repaint()](Component#repaint()) - Method in class i4Framework.base.components.[Component](Component)
 
-[RepaintEvent](i4Framework/base/events/components/RepaintEvent.html "class in i4Framework.base.events.components") - Class in [i4Framework.base.events.components](i4Framework/base/events/components/package-summary.html)
+[RepaintEvent](RepaintEvent) - Class in [i4Framework.base.events.components](package-summary)
 
-[RepaintEvent()](i4Framework/base/events/components/RepaintEvent.html#%3Cinit%3E()) - Constructor for class i4Framework.base.events.components.[RepaintEvent](i4Framework/base/events/components/RepaintEvent.html "class in i4Framework.base.events.components")
+[RepaintEvent()](RepaintEvent#%3Cinit%3E()) - Constructor for class i4Framework.base.events.components.[RepaintEvent](RepaintEvent)
 
-[repeat3(float)](i4Framework/base/Color.html#repeat3(float)) - Static method in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[repeat3(float)](Color#repeat3(float)) - Static method in class i4Framework.base.[Color](Color)
 
-[repeat3(int)](i4Framework/base/Color.html#repeat3(int)) - Static method in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[repeat3(int)](Color#repeat3(int)) - Static method in class i4Framework.base.[Color](Color)
 
-[reset()](i4Framework/base/points/Point.html#reset()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[reset()](Point#reset()) - Method in class i4Framework.base.points.[Point](Point)
 
-[reset()](i4Framework/base/points/PointAttach.html#reset()) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[reset()](PointAttach#reset()) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[RIGHT](i4Framework/base/HorizontalAlign.html#RIGHT) - Enum constant in enum class i4Framework.base.[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
+[RIGHT](HorizontalAlign#RIGHT) - Enum constant in enum class i4Framework.base.[HorizontalAlign](HorizontalAlign)
 
-[run(T)](i4Framework/base/EventListener.html#run(T)) - Method in interface i4Framework.base.[EventListener](i4Framework/base/EventListener.html "interface in i4Framework.base")
+[run(T)](EventListener#run(T)) - Method in interface i4Framework.base.[EventListener](EventListener)
 
 S
 -
 
-[scroll](i4Framework/base/events/input/MouseScrollEvent.html#scroll) - Variable in class i4Framework.base.events.input.[MouseScrollEvent](i4Framework/base/events/input/MouseScrollEvent.html "class in i4Framework.base.events.input")
+[scroll](MouseScrollEvent#scroll) - Variable in class i4Framework.base.events.input.[MouseScrollEvent](MouseScrollEvent)
 
-[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[ScrollBar](ScrollBar) - Class in [i4Framework.base.components](package-summary)
 
-[ScrollBar()](i4Framework/base/components/ScrollBar.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[ScrollBar()](ScrollBar#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[ScrollBar(Orientation)](i4Framework/base/components/ScrollBar.html#%3Cinit%3E(i4Framework.base.Orientation)) - Constructor for class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[ScrollBar(Orientation)](ScrollBar#%3Cinit%3E(i4Framework.base.Orientation)) - Constructor for class i4Framework.base.components.[ScrollBar](ScrollBar)
 
-[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent) - Class in [i4Framework.base.components](package-summary)
 
-[ScrollEvent(int, int)](i4Framework/base/components/ScrollBar.ScrollEvent.html#%3Cinit%3E(int,int)) - Constructor for class i4Framework.base.components.[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components")
+[ScrollEvent(int, int)](ScrollBar.ScrollEvent#%3Cinit%3E(int,int)) - Constructor for class i4Framework.base.components.[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent)
 
-[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[ScrollPane](ScrollPane) - Class in [i4Framework.base.components](package-summary)
 
-[ScrollPane()](i4Framework/base/components/ScrollPane.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[ScrollPane()](ScrollPane#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[ScrollPane](ScrollPane)
 
-[set(Point)](i4Framework/base/points/PointSet.html#set(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[set(Point)](PointSet#set(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSet](PointSet)
 
-[setBackground(Color)](i4Framework/base/components/Button.html#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
+[setBackground(Color)](Button#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Button](Button)
 
-[setBackground(Color)](i4Framework/base/components/Panel.html#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Panel](i4Framework/base/components/Panel.html "class in i4Framework.base.components")
+[setBackground(Color)](Panel#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Panel](Panel)
 
-[setBackground(Color)](i4Framework/base/components/Window.html#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[setBackground(Color)](Window#setBackground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Window](Window)
 
-[setColor(Color)](i4Framework/base/Context.html#setColor(i4Framework.base.Color)) - Method in interface i4Framework.base.[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[setColor(Color)](Context#setColor(i4Framework.base.Color)) - Method in interface i4Framework.base.[Context](Context)
 
-[setContent(Container)](i4Framework/base/components/ScrollPane.html#setContent(i4Framework.base.components.Container)) - Method in class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[setContent(Container)](ScrollPane#setContent(i4Framework.base.components.Container)) - Method in class i4Framework.base.components.[ScrollPane](ScrollPane)
 
-[setCurrentDir(File)](i4Framework/base/components/FileChooser.html#setCurrentDir(java.io.File)) - Method in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
-
-Deprecated.
-
-[setEndX(Point)](i4Framework/base/components/Component.html#setEndX(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setEndY(Point)](i4Framework/base/components/Component.html#setEndY(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setForeground(Color)](i4Framework/base/components/Button.html#setForeground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
-
-[setForeground(Color)](i4Framework/base/components/Label.html#setForeground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
-
-[setHeight(float)](i4Framework/base/components/Component.html#setHeight(float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setHorizontalAlign(HorizontalAlign)](i4Framework/base/components/Button.html#setHorizontalAlign(i4Framework.base.HorizontalAlign)) - Method in class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
-
-[setHorizontalAlign(HorizontalAlign)](i4Framework/base/components/Label.html#setHorizontalAlign(i4Framework.base.HorizontalAlign)) - Method in class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
-
-[setLocation(float, float)](i4Framework/base/components/Component.html#setLocation(float,float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setMax(int)](i4Framework/base/components/ScrollBar.html#setMax(int)) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
-
-[setMin(int)](i4Framework/base/components/ScrollBar.html#setMin(int)) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
-
-[setPoint(Point)](i4Framework/base/points/PointAttach.html#setPoint(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
-
-[setPoint1(Point)](i4Framework/base/points/PointSubtract.html#setPoint1(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
-
-[setPoint2(Point)](i4Framework/base/points/PointSubtract.html#setPoint2(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
-
-[setScroll(int)](i4Framework/base/components/ScrollBar.html#setScroll(int)) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
-
-[setScroll(int, int)](i4Framework/base/components/ScrollPane.html#setScroll(int,int)) - Method in class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
-
-[setSize(float, float)](i4Framework/base/components/Component.html#setSize(float,float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setStartX(Point)](i4Framework/base/components/Component.html#setStartX(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setStartY(Point)](i4Framework/base/components/Component.html#setStartY(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setText(String)](i4Framework/base/components/Button.html#setText(java.lang.String)) - Method in class i4Framework.base.components.[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
-
-[setText(String)](i4Framework/base/components/Label.html#setText(java.lang.String)) - Method in class i4Framework.base.components.[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
-
-[setTitle(String)](i4Framework/base/components/Window.html#setTitle(java.lang.String)) - Method in class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
-
-[setUnitIncrement(int)](i4Framework/base/components/ScrollBar.html#setUnitIncrement(int)) - Method in class i4Framework.base.components.[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
-
-[setVisible(boolean)](i4Framework/base/components/Component.html#setVisible(boolean)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setWidth(float)](i4Framework/base/components/Component.html#setWidth(float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setX(float)](i4Framework/base/components/Component.html#setX(float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[setY(float)](i4Framework/base/components/Component.html#setY(float)) - Method in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
-
-[silentReset()](i4Framework/base/points/Point.html#silentReset()) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
-
-[SingleEvent](i4Framework/base/events/SingleEvent.html "class in i4Framework.base.events") - Class in [i4Framework.base.events](i4Framework/base/events/package-summary.html)
-
-[SingleEvent()](i4Framework/base/events/SingleEvent.html#%3Cinit%3E()) - Constructor for class i4Framework.base.events.[SingleEvent](i4Framework/base/events/SingleEvent.html "class in i4Framework.base.events")
-
-[spliterator()](i4Framework/base/components/Container.html#spliterator()) - Method in class i4Framework.base.components.[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
-
-[start()](i4Framework/base/components/FileChooser.html#start()) - Method in class i4Framework.base.components.[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[setCurrentDir(File)](FileChooser#setCurrentDir(java.io.File)) - Method in class i4Framework.base.components.[FileChooser](FileChooser)
 
 Deprecated.
 
-[startX](i4Framework/base/components/Component.html#startX) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[setEndX(Point)](Component#setEndX(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](Component)
 
-[startY](i4Framework/base/components/Component.html#startY) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[setEndY(Point)](Component#setEndY(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](Component)
 
-[subscribe(Runnable)](i4Framework/base/points/Point.html#subscribe(java.lang.Runnable)) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[setForeground(Color)](Button#setForeground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Button](Button)
+
+[setForeground(Color)](Label#setForeground(i4Framework.base.Color)) - Method in class i4Framework.base.components.[Label](Label)
+
+[setHeight(float)](Component#setHeight(float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setHorizontalAlign(HorizontalAlign)](Button#setHorizontalAlign(i4Framework.base.HorizontalAlign)) - Method in class i4Framework.base.components.[Button](Button)
+
+[setHorizontalAlign(HorizontalAlign)](Label#setHorizontalAlign(i4Framework.base.HorizontalAlign)) - Method in class i4Framework.base.components.[Label](Label)
+
+[setLocation(float, float)](Component#setLocation(float,float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setMax(int)](ScrollBar#setMax(int)) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
+
+[setMin(int)](ScrollBar#setMin(int)) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
+
+[setPoint(Point)](PointAttach#setPoint(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointAttach](PointAttach)
+
+[setPoint1(Point)](PointSubtract#setPoint1(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSubtract](PointSubtract)
+
+[setPoint2(Point)](PointSubtract#setPoint2(i4Framework.base.points.Point)) - Method in class i4Framework.base.points.[PointSubtract](PointSubtract)
+
+[setScroll(int)](ScrollBar#setScroll(int)) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
+
+[setScroll(int, int)](ScrollPane#setScroll(int,int)) - Method in class i4Framework.base.components.[ScrollPane](ScrollPane)
+
+[setSize(float, float)](Component#setSize(float,float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setStartX(Point)](Component#setStartX(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setStartY(Point)](Component#setStartY(i4Framework.base.points.Point)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setText(String)](Button#setText(java.lang.String)) - Method in class i4Framework.base.components.[Button](Button)
+
+[setText(String)](Label#setText(java.lang.String)) - Method in class i4Framework.base.components.[Label](Label)
+
+[setTitle(String)](Window#setTitle(java.lang.String)) - Method in class i4Framework.base.components.[Window](Window)
+
+[setUnitIncrement(int)](ScrollBar#setUnitIncrement(int)) - Method in class i4Framework.base.components.[ScrollBar](ScrollBar)
+
+[setVisible(boolean)](Component#setVisible(boolean)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setWidth(float)](Component#setWidth(float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setX(float)](Component#setX(float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[setY(float)](Component#setY(float)) - Method in class i4Framework.base.components.[Component](Component)
+
+[silentReset()](Point#silentReset()) - Method in class i4Framework.base.points.[Point](Point)
+
+[SingleEvent](SingleEvent) - Class in [i4Framework.base.events](package-summary)
+
+[SingleEvent()](SingleEvent#%3Cinit%3E()) - Constructor for class i4Framework.base.events.[SingleEvent](SingleEvent)
+
+[spliterator()](Container#spliterator()) - Method in class i4Framework.base.components.[Container](Container)
+
+[start()](FileChooser#start()) - Method in class i4Framework.base.components.[FileChooser](FileChooser)
+
+Deprecated.
+
+[startX](Component#startX) - Variable in class i4Framework.base.components.[Component](Component)
+
+[startY](Component#startY) - Variable in class i4Framework.base.components.[Component](Component)
+
+[subscribe(Runnable)](Point#subscribe(java.lang.Runnable)) - Method in class i4Framework.base.points.[Point](Point)
 
 T
 -
 
-[toAwtColor()](i4Framework/base/Color.html#toAwtColor()) - Method in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[toAwtColor()](Color#toAwtColor()) - Method in class i4Framework.base.[Color](Color)
 
 U
 -
 
-[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base") - Enum Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[Unit](Unit) - Enum Class in [i4Framework.base](package-summary)
 
-[unsubscribe(Runnable)](i4Framework/base/points/Point.html#unsubscribe(java.lang.Runnable)) - Method in class i4Framework.base.points.[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[unsubscribe(Runnable)](Point#unsubscribe(java.lang.Runnable)) - Method in class i4Framework.base.points.[Point](Point)
 
 V
 -
 
-[value](i4Framework/base/events/VisibleEvent.html#value) - Variable in class i4Framework.base.events.[VisibleEvent](i4Framework/base/events/VisibleEvent.html "class in i4Framework.base.events")
+[value](VisibleEvent#value) - Variable in class i4Framework.base.events.[VisibleEvent](VisibleEvent)
 
-[value](i4Framework/base/points/PointAttach.html#value) - Variable in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[value](PointAttach#value) - Variable in class i4Framework.base.points.[PointAttach](PointAttach)
 
-[valueOf(String)](i4Framework/base/HorizontalAlign.html#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
-
-Returns the enum constant of this class with the specified name.
-
-[valueOf(String)](i4Framework/base/Orientation.html#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base")
+[valueOf(String)](HorizontalAlign#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[HorizontalAlign](HorizontalAlign)
 
 Returns the enum constant of this class with the specified name.
 
-[valueOf(String)](i4Framework/base/Unit.html#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base")
+[valueOf(String)](Orientation#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[Orientation](Orientation)
 
 Returns the enum constant of this class with the specified name.
 
-[values()](i4Framework/base/HorizontalAlign.html#values()) - Static method in enum class i4Framework.base.[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
+[valueOf(String)](Unit#valueOf(java.lang.String)) - Static method in enum class i4Framework.base.[Unit](Unit)
+
+Returns the enum constant of this class with the specified name.
+
+[values()](HorizontalAlign#values()) - Static method in enum class i4Framework.base.[HorizontalAlign](HorizontalAlign)
 
 Returns an array containing the constants of this enum class, in the order they are declared.
 
-[values()](i4Framework/base/Orientation.html#values()) - Static method in enum class i4Framework.base.[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base")
+[values()](Orientation#values()) - Static method in enum class i4Framework.base.[Orientation](Orientation)
 
 Returns an array containing the constants of this enum class, in the order they are declared.
 
-[values()](i4Framework/base/Unit.html#values()) - Static method in enum class i4Framework.base.[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base")
+[values()](Unit#values()) - Static method in enum class i4Framework.base.[Unit](Unit)
 
 Returns an array containing the constants of this enum class, in the order they are declared.
 
-[vBar](i4Framework/base/components/ScrollPane.html#vBar) - Variable in class i4Framework.base.components.[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[vBar](ScrollPane#vBar) - Variable in class i4Framework.base.components.[ScrollPane](ScrollPane)
 
-[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base") - Class in [i4Framework.base](i4Framework/base/package-summary.html)
+[Vector2D](Vector2D) - Class in [i4Framework.base](package-summary)
 
-[Vector2D(float, float)](i4Framework/base/Vector2D.html#%3Cinit%3E(float,float)) - Constructor for class i4Framework.base.[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base")
+[Vector2D(float, float)](Vector2D#%3Cinit%3E(float,float)) - Constructor for class i4Framework.base.[Vector2D](Vector2D)
 
-[VERTICAL](i4Framework/base/Orientation.html#VERTICAL) - Enum constant in enum class i4Framework.base.[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base")
+[VERTICAL](Orientation#VERTICAL) - Enum constant in enum class i4Framework.base.[Orientation](Orientation)
 
-[VisibleEvent](i4Framework/base/events/VisibleEvent.html "class in i4Framework.base.events") - Class in [i4Framework.base.events](i4Framework/base/events/package-summary.html)
+[VisibleEvent](VisibleEvent) - Class in [i4Framework.base.events](package-summary)
 
-[VisibleEvent(boolean)](i4Framework/base/events/VisibleEvent.html#%3Cinit%3E(boolean)) - Constructor for class i4Framework.base.events.[VisibleEvent](i4Framework/base/events/VisibleEvent.html "class in i4Framework.base.events")
+[VisibleEvent(boolean)](VisibleEvent#%3Cinit%3E(boolean)) - Constructor for class i4Framework.base.events.[VisibleEvent](VisibleEvent)
 
 W
 -
 
-[WHITE](i4Framework/base/Color.html#WHITE) - Static variable in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[WHITE](Color#WHITE) - Static variable in class i4Framework.base.[Color](Color)
 
-[width](i4Framework/base/ATexture.html#width) - Variable in class i4Framework.base.[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base")
+[width](ATexture#width) - Variable in class i4Framework.base.[ATexture](ATexture)
 
-[width](i4Framework/base/components/Component.html#width) - Variable in class i4Framework.base.components.[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[width](Component#width) - Variable in class i4Framework.base.components.[Component](Component)
 
-[window](i4Framework/base/events/window/CenterWindowEvent.html#window) - Variable in class i4Framework.base.events.window.[CenterWindowEvent](i4Framework/base/events/window/CenterWindowEvent.html "class in i4Framework.base.events.window")
+[window](CenterWindowEvent#window) - Variable in class i4Framework.base.events.window.[CenterWindowEvent](CenterWindowEvent)
 
-[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components") - Class in [i4Framework.base.components](i4Framework/base/components/package-summary.html)
+[Window](Window) - Class in [i4Framework.base.components](package-summary)
 
-[Window()](i4Framework/base/components/Window.html#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[Window()](Window#%3Cinit%3E()) - Constructor for class i4Framework.base.components.[Window](Window)
 
-[withAlpha(float)](i4Framework/base/Color.html#withAlpha(float)) - Method in class i4Framework.base.[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[withAlpha(float)](Color#withAlpha(float)) - Method in class i4Framework.base.[Color](Color)
 
 X
 -
 
-[x](i4Framework/base/Vector2D.html#x) - Variable in class i4Framework.base.[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base")
+[x](Vector2D#x) - Variable in class i4Framework.base.[Vector2D](Vector2D)
 
 Y
 -
 
-[y](i4Framework/base/Vector2D.html#y) - Variable in class i4Framework.base.[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base")
+[y](Vector2D#y) - Variable in class i4Framework.base.[Vector2D](Vector2D)
 
 Z
 -
 
-[ZERO](i4Framework/base/points/PointAttach.html#ZERO) - Static variable in class i4Framework.base.points.[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[ZERO](PointAttach#ZERO) - Static variable in class i4Framework.base.points.[PointAttach](PointAttach)
 
 [A](#I:A) [B](#I:B) [C](#I:C) [D](#I:D) [E](#I:E) [F](#I:F) [G](#I:G) [H](#I:H) [I](#I:I) [L](#I:L) [M](#I:M) [N](#I:N) [O](#I:O) [P](#I:P) [R](#I:R) [S](#I:S) [T](#I:T) [U](#I:U) [V](#I:V) [W](#I:W) [X](#I:X) [Y](#I:Y) [Z](#I:Z)  
-[All Classes and Interfaces](allclasses-index.html)|[All Packages](allpackages-index.html)|[Constant Field Values](constant-values.html)
+[All Classes and Interfaces](allclasses-index)|[All Packages](allpackages-index)|[Constant Field Values](constant-values)

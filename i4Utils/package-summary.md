@@ -11,11 +11,11 @@ package i4Utils
     
     Description
     
-    [i4Utils.logger](logger/package-summary.html)
+    [i4Utils.logger](package-summary)
     
-    [i4Utils.themeDetectors](themeDetectors/package-summary.html)
+    [i4Utils.themeDetectors](package-summary)
     
-    [i4Utils.web](web/package-summary.html)
+    [i4Utils.web](package-summary)
     
 *   All Classes and InterfacesInterfacesClassesEnum Classes
     
@@ -23,32 +23,32 @@ package i4Utils
     
     Description
     
-    [FastList](FastList.html "class in i4Utils")<E>
+    [FastList](FastList)<E>
     
-    [FastList.AddState](FastList.AddState.html "class in i4Utils")<E>
+    [FastList.AddState](FastList.AddState)<E>
     
-    [FastList.ArrayState](FastList.ArrayState.html "class in i4Utils")<E>
+    [FastList.ArrayState](FastList.ArrayState)<E>
     
-    [FastList.EmptyState](FastList.EmptyState.html "class in i4Utils")<E>
+    [FastList.EmptyState](FastList.EmptyState)<E>
     
-    [FastList.RemoveByIndexState](FastList.RemoveByIndexState.html "class in i4Utils")<E>
+    [FastList.RemoveByIndexState](FastList.RemoveByIndexState)<E>
     
-    [FastList.State](FastList.State.html "class in i4Utils")<E>
+    [FastList.State](FastList.State)<E>
     
-    [IDestructor](IDestructor.html "interface in i4Utils")
+    [IDestructor](IDestructor)
     
-    [IO](IO.html "class in i4Utils")
+    [IO](IO)
     
-    [MutableCharArray](MutableCharArray.html "class in i4Utils")
+    [MutableCharArray](MutableCharArray)
     
-    [OS](OS.html "class in i4Utils")
+    [OS](OS)
     
-    [OS.Theme](OS.Theme.html "enum class in i4Utils")
+    [OS.Theme](OS.Theme)
     
     Deprecated.
     
-    [Runnable1a](Runnable1a.html "interface in i4Utils")<A1>
+    [Runnable1a](Runnable1a)<A1>
     
-    [Str](Str.html "class in i4Utils")
+    [Str](Str)
     
-    [SyncVar](SyncVar.html "class in i4Utils")<T>
+    [SyncVar](SyncVar)<T>

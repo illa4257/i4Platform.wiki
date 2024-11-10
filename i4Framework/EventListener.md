@@ -1,11 +1,11 @@
-Package [i4Framework.base](package-summary.html)
+Package [i4Framework.base](package-summary)
 
-Interface EventListener<T extends [Event](events/Event.html "class in i4Framework.base.events")\>
+Interface EventListener<T extends [Event](Event)\>
 =================================================================================================
 
 * * *
 
-public interface EventListener<T extends [Event](events/Event.html "class in i4Framework.base.events")\>
+public interface EventListener<T extends [Event](Event)\>
 
 *   Method Summary
     --------------
@@ -20,7 +20,7 @@ public interface EventListener<T extends [Event](events/Event.html "class in i4F
     
     `void`
     
-    `[run](#run(T))([T](EventListener.html "type parameter in EventListener") event)`
+    `[run](#run(T))([T](EventListener) event)`
     
 
 *   Method Details
@@ -28,4 +28,4 @@ public interface EventListener<T extends [Event](events/Event.html "class in i4F
     
     *   ### run
         
-        void run([T](EventListener.html "type parameter in EventListener") event)
+        void run([T](EventListener) event)

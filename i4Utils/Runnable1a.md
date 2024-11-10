@@ -1,4 +1,4 @@
-Package [i4Utils](package-summary.html)
+Package [i4Utils](package-summary)
 
 Interface Runnable1a<A1>
 ========================
@@ -20,7 +20,7 @@ public interface Runnable1a<A1>
     
     `void`
     
-    `[run](#run(A1))([A1](Runnable1a.html "type parameter in Runnable1a") arg)`
+    `[run](#run(A1))([A1](Runnable1a) arg)`
     
 
 *   Method Details
@@ -28,4 +28,4 @@ public interface Runnable1a<A1>
     
     *   ### run
         
-        void run([A1](Runnable1a.html "type parameter in Runnable1a") arg)
+        void run([A1](Runnable1a) arg)

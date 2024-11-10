@@ -1,19 +1,19 @@
-Package [i4Utils.logger](package-summary.html)
+Package [i4Utils.logger](package-summary)
 
 Class i4Logger
 ==============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Utils.logger.i4Logger
 
 All Implemented Interfaces:
 
-`[LogHandler](LogHandler.html "interface in i4Utils.logger")`
+`[LogHandler](LogHandler)`
 
 * * *
 
-public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") implements [LogHandler](LogHandler.html "interface in i4Utils.logger")
+public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) implements [LogHandler](LogHandler)
 
 *   Field Summary
     -------------
@@ -26,11 +26,11 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
     
     Description
     
-    `static final [i4Logger](i4Logger.html "class in i4Utils.logger")`
+    `static final [i4Logger](i4Logger)`
     
     `[INSTANCE](#INSTANCE)`
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[name](#name)`
     
@@ -45,7 +45,7 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
     
     `[i4Logger](#%3Cinit%3E())()`
     
-    `[i4Logger](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") name)`
+    `[i4Logger](#%3Cinit%3E(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) name)`
     
 *   Method Summary
     --------------
@@ -58,65 +58,65 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
     
     Description
     
-    `static [i4Logger](i4Logger.html "class in i4Utils.logger")`
+    `static [i4Logger](i4Logger)`
     
     `[getParent](#getParent())()`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.Object))([Level](Level.html "enum class in i4Utils.logger") level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") object)`
+    `[log](#log(i4Utils.logger.Level,java.lang.Object))([Level](Level) level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) object)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.Object...))([Level](Level.html "enum class in i4Utils.logger") level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")... objects)`
+    `[log](#log(i4Utils.logger.Level,java.lang.Object...))([Level](Level) level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)... objects)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.String))([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message)`
+    `[log](#log(i4Utils.logger.Level,java.lang.String))([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.StackTraceElement%5B%5D))([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html "class or interface in java.lang")[] stackTraceElements)`
+    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.StackTraceElement%5B%5D))([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html)[] stackTraceElements)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.String))([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message)`
+    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.String))([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html "class or interface in java.lang")[] stackTraceElements)`
+    `[log](#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html)[] stackTraceElements)`
     
     `void`
     
-    `[log](#log(i4Utils.logger.Level,java.lang.Throwable))([Level](Level.html "enum class in i4Utils.logger") level, [Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html "class or interface in java.lang") throwable)`
+    `[log](#log(i4Utils.logger.Level,java.lang.Throwable))([Level](Level) level, [Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html) throwable)`
     
     `void`
     
-    `[log](#log(java.lang.Throwable))([Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html "class or interface in java.lang") throwable)`
+    `[log](#log(java.lang.Throwable))([Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html) throwable)`
     
-    `[OutputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/OutputStream.html "class or interface in java.io")`
+    `[OutputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/OutputStream.html)`
     
-    `[newOutputStream](#newOutputStream(i4Utils.logger.Level))([Level](Level.html "enum class in i4Utils.logger") level)`
+    `[newOutputStream](#newOutputStream(i4Utils.logger.Level))([Level](Level) level)`
     
     `boolean`
     
-    `[registerHandler](#registerHandler(i4Utils.logger.LogHandler))([LogHandler](LogHandler.html "interface in i4Utils.logger") handler)`
+    `[registerHandler](#registerHandler(i4Utils.logger.LogHandler))([LogHandler](LogHandler) handler)`
     
     `static boolean`
     
-    `[setParent](#setParent(i4Utils.logger.i4Logger))([i4Logger](i4Logger.html "class in i4Utils.logger") newParent)`
+    `[setParent](#setParent(i4Utils.logger.i4Logger))([i4Logger](i4Logger) newParent)`
     
-    `[i4Logger](i4Logger.html "class in i4Utils.logger")`
+    `[i4Logger](i4Logger)`
     
-    `[sub](#sub(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") name)`
+    `[sub](#sub(java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) name)`
     
     `boolean`
     
-    `[unregisterHandler](#unregisterHandler(i4Utils.logger.LogHandler))([LogHandler](LogHandler.html "interface in i4Utils.logger") handler)`
+    `[unregisterHandler](#unregisterHandler(i4Utils.logger.LogHandler))([LogHandler](LogHandler) handler)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -124,11 +124,11 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
     
     *   ### INSTANCE
         
-        public static final [i4Logger](i4Logger.html "class in i4Utils.logger") INSTANCE
+        public static final [i4Logger](i4Logger) INSTANCE
         
     *   ### name
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") name
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) name
         
     
 *   Constructor Details
@@ -140,7 +140,7 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
         
     *   ### i4Logger
         
-        public i4Logger([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") name)
+        public i4Logger([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) name)
         
     
 *   Method Details
@@ -148,67 +148,67 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
     
     *   ### setParent
         
-        public static boolean setParent([i4Logger](i4Logger.html "class in i4Utils.logger") newParent)
+        public static boolean setParent([i4Logger](i4Logger) newParent)
         
     *   ### getParent
         
-        public static [i4Logger](i4Logger.html "class in i4Utils.logger") getParent()
+        public static [i4Logger](i4Logger) getParent()
         
     *   ### newOutputStream
         
-        public [OutputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/OutputStream.html "class or interface in java.io") newOutputStream([Level](Level.html "enum class in i4Utils.logger") level)
+        public [OutputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/OutputStream.html) newOutputStream([Level](Level) level)
         
     *   ### registerHandler
         
-        public boolean registerHandler([LogHandler](LogHandler.html "interface in i4Utils.logger") handler)
+        public boolean registerHandler([LogHandler](LogHandler) handler)
         
     *   ### unregisterHandler
         
-        public boolean unregisterHandler([LogHandler](LogHandler.html "interface in i4Utils.logger") handler)
+        public boolean unregisterHandler([LogHandler](LogHandler) handler)
         
     *   ### sub
         
-        public [i4Logger](i4Logger.html "class in i4Utils.logger") sub([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") name)
+        public [i4Logger](i4Logger) sub([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) name)
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message)
+        public void log([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message)
         
         Specified by:
         
-        `[log](LogHandler.html#log(i4Utils.logger.Level,java.lang.String,java.lang.String))` in interface `[LogHandler](LogHandler.html "interface in i4Utils.logger")`
+        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String))` in interface `[LogHandler](LogHandler)`
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html "class or interface in java.lang")\[\] stackTraceElements)
+        public void log([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) prefix, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html)\[\] stackTraceElements)
         
         Specified by:
         
-        `[log](LogHandler.html#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))` in interface `[LogHandler](LogHandler.html "interface in i4Utils.logger")`
+        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))` in interface `[LogHandler](LogHandler)`
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message)
+        public void log([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message)
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html "class or interface in java.lang")\[\] stackTraceElements)
+        public void log([Level](Level) level, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) message, [StackTraceElement](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/StackTraceElement.html)\[\] stackTraceElements)
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html "class or interface in java.lang") throwable)
+        public void log([Level](Level) level, [Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html) throwable)
         
     *   ### log
         
-        public void log([Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html "class or interface in java.lang") throwable)
+        public void log([Throwable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html) throwable)
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")... objects)
+        public void log([Level](Level) level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)... objects)
         
     *   ### log
         
-        public void log([Level](Level.html "enum class in i4Utils.logger") level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") object)
+        public void log([Level](Level) level, [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) object)
 
 # Example
 

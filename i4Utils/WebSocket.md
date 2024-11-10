@@ -1,21 +1,21 @@
-Package [i4Utils.web](package-summary.html)
+Package [i4Utils.web](package-summary)
 
 Class WebSocket
 ===============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Utils.web.WebStream](WebStream.html "class in i4Utils.web")
+[i4Utils.web.WebStream](WebStream)
 
 i4Utils.web.WebSocket
 
 All Implemented Interfaces:
 
-`[AutoCloseable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/AutoCloseable.html "class or interface in java.lang")`
+`[AutoCloseable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/AutoCloseable.html)`
 
 * * *
 
-public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web")
+public class WebSocket extends [WebStream](WebStream)
 
 *   Field Summary
     -------------
@@ -28,7 +28,7 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     Description
     
-    `final [Map](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html "class or interface in java.util")<[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang"),[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")>`
+    `final [Map](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html),[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)>`
     
     `[headers](#headers)`
     
@@ -36,13 +36,13 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     `[responseCode](#responseCode)`
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[responseStatus](#responseStatus)`
     
-    ### Fields inherited from class i4Utils.web.[WebStream](WebStream.html "class in i4Utils.web")
+    ### Fields inherited from class i4Utils.web.[WebStream](WebStream)
     
-    `[charset](WebStream.html#charset), [inputStream](WebStream.html#inputStream), [outputStream](WebStream.html#outputStream), [socket](WebStream.html#socket)`
+    `[charset](WebStream#charset), [inputStream](WebStream#inputStream), [outputStream](WebStream#outputStream), [socket](WebStream#socket)`
     
 *   Constructor Summary
     -------------------
@@ -53,9 +53,9 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     Description
     
-    `[WebSocket](#%3Cinit%3E(i4Utils.web.WebStream))([WebStream](WebStream.html "class in i4Utils.web") stream)`
+    `[WebSocket](#%3Cinit%3E(i4Utils.web.WebStream))([WebStream](WebStream) stream)`
     
-    `[WebSocket](#%3Cinit%3E(java.net.Socket))([Socket](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/Socket.html "class or interface in java.net") socket)`
+    `[WebSocket](#%3Cinit%3E(java.net.Socket))([Socket](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/Socket.html) socket)`
     
 *   Method Summary
     --------------
@@ -68,17 +68,17 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     Description
     
-    `[WebInputStream](WebInputStream.html "class in i4Utils.web")`
+    `[WebInputStream](WebInputStream)`
     
     `[getInputStream](#getInputStream())()`
     
-    ### Methods inherited from class i4Utils.web.[WebStream](WebStream.html "class in i4Utils.web")
+    ### Methods inherited from class i4Utils.web.[WebStream](WebStream)
     
-    `[close](WebStream.html#close()), [flush](WebStream.html#flush()), [readChar](WebStream.html#readChar()), [readStr](WebStream.html#readStr(char,int)), [readStrLn](WebStream.html#readStrLn(char,int)), [readStrLn](WebStream.html#readStrLn(int)), [skipSpaces](WebStream.html#skipSpaces(int)), [write](WebStream.html#write(byte%5B%5D)), [write](WebStream.html#write(char%5B%5D)), [write](WebStream.html#write(java.lang.String))`
+    `[close](WebStream#close()), [flush](WebStream#flush()), [readChar](WebStream#readChar()), [readStr](WebStream#readStr(char,int)), [readStrLn](WebStream#readStrLn(char,int)), [readStrLn](WebStream#readStrLn(int)), [skipSpaces](WebStream#skipSpaces(int)), [write](WebStream#write(byte%5B%5D)), [write](WebStream#write(char%5B%5D)), [write](WebStream#write(java.lang.String))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -90,11 +90,11 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
         
     *   ### responseStatus
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") responseStatus
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) responseStatus
         
     *   ### headers
         
-        public final [Map](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html "class or interface in java.util")<[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang"),[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")\> headers
+        public final [Map](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html)<[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html),[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)\> headers
         
     
 *   Constructor Details
@@ -102,19 +102,19 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     *   ### WebSocket
         
-        public WebSocket([Socket](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/Socket.html "class or interface in java.net") socket) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")
+        public WebSocket([Socket](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/net/Socket.html) socket) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)
         
         Throws:
         
-        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")`
+        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)`
         
     *   ### WebSocket
         
-        public WebSocket([WebStream](WebStream.html "class in i4Utils.web") stream) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")
+        public WebSocket([WebStream](WebStream) stream) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)
         
         Throws:
         
-        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")`
+        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)`
         
     
 *   Method Details
@@ -122,4 +122,4 @@ public class WebSocket extends [WebStream](WebStream.html "class in i4Utils.web"
     
     *   ### getInputStream
         
-        public [WebInputStream](WebInputStream.html "class in i4Utils.web") getInputStream()
+        public [WebInputStream](WebInputStream) getInputStream()

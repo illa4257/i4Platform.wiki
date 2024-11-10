@@ -1,17 +1,17 @@
-Package [i4Framework.base.events.components](package-summary.html)
+Package [i4Framework.base.events.components](package-summary)
 
 Class AddComponentEvent
 =======================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.events.Event](../Event.html "class in i4Framework.base.events")
+[i4Framework.base.events.Event](Event)
 
 i4Framework.base.events.components.AddComponentEvent
 
 * * *
 
-public class AddComponentEvent extends [Event](../Event.html "class in i4Framework.base.events")
+public class AddComponentEvent extends [Event](Event)
 
 *   Field Summary
     -------------
@@ -24,11 +24,11 @@ public class AddComponentEvent extends [Event](../Event.html "class in i4Framewo
     
     Description
     
-    `final [Component](../../components/Component.html "class in i4Framework.base.components")`
+    `final [Component](Component)`
     
     `[child](#child)`
     
-    `final [Container](../../components/Container.html "class in i4Framework.base.components")`
+    `final [Container](Container)`
     
     `[parent](#parent)`
     
@@ -41,14 +41,14 @@ public class AddComponentEvent extends [Event](../Event.html "class in i4Framewo
     
     Description
     
-    `[AddComponentEvent](#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component))([Container](../../components/Container.html "class in i4Framework.base.components") parent, [Component](../../components/Component.html "class in i4Framework.base.components") child)`
+    `[AddComponentEvent](#%3Cinit%3E(i4Framework.base.components.Container,i4Framework.base.components.Component))([Container](Container) parent, [Component](Component) child)`
     
 *   Method Summary
     --------------
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -56,11 +56,11 @@ public class AddComponentEvent extends [Event](../Event.html "class in i4Framewo
     
     *   ### parent
         
-        public final [Container](../../components/Container.html "class in i4Framework.base.components") parent
+        public final [Container](Container) parent
         
     *   ### child
         
-        public final [Component](../../components/Component.html "class in i4Framework.base.components") child
+        public final [Component](Component) child
         
     
 *   Constructor Details
@@ -68,4 +68,4 @@ public class AddComponentEvent extends [Event](../Event.html "class in i4Framewo
     
     *   ### AddComponentEvent
         
-        public AddComponentEvent([Container](../../components/Container.html "class in i4Framework.base.components") parent, [Component](../../components/Component.html "class in i4Framework.base.components") child)
+        public AddComponentEvent([Container](Container) parent, [Component](Component) child)

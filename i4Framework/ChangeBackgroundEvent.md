@@ -1,19 +1,19 @@
-Package [i4Framework.base.events.window](package-summary.html)
+Package [i4Framework.base.events.window](package-summary)
 
 Class ChangeBackgroundEvent
 ===========================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.events.Event](../Event.html "class in i4Framework.base.events")
+[i4Framework.base.events.Event](Event)
 
-[i4Framework.base.events.SingleEvent](../SingleEvent.html "class in i4Framework.base.events")
+[i4Framework.base.events.SingleEvent](SingleEvent)
 
 i4Framework.base.events.window.ChangeBackgroundEvent
 
 * * *
 
-public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "class in i4Framework.base.events")
+public class ChangeBackgroundEvent extends [SingleEvent](SingleEvent)
 
 *   Field Summary
     -------------
@@ -26,11 +26,11 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     Description
     
-    `final [Component](../../components/Component.html "class in i4Framework.base.components")`
+    `final [Component](Component)`
     
     `[component](#component)`
     
-    `final [Color](../../Color.html "class in i4Framework.base")`
+    `final [Color](Color)`
     
     `[newColor](#newColor)`
     
@@ -43,7 +43,7 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     Description
     
-    `[ChangeBackgroundEvent](#%3Cinit%3E(i4Framework.base.components.Component,i4Framework.base.Color))([Component](../../components/Component.html "class in i4Framework.base.components") component, [Color](../../Color.html "class in i4Framework.base") newColor)`
+    `[ChangeBackgroundEvent](#%3Cinit%3E(i4Framework.base.components.Component,i4Framework.base.Color))([Component](Component) component, [Color](Color) newColor)`
     
 *   Method Summary
     --------------
@@ -56,13 +56,13 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     Description
     
-    `[SingleEvent](../SingleEvent.html "class in i4Framework.base.events")`
+    `[SingleEvent](SingleEvent)`
     
-    `[combine](#combine(i4Framework.base.events.SingleEvent))([SingleEvent](../SingleEvent.html "class in i4Framework.base.events") old)`
+    `[combine](#combine(i4Framework.base.events.SingleEvent))([SingleEvent](SingleEvent) old)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -70,11 +70,11 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     *   ### component
         
-        public final [Component](../../components/Component.html "class in i4Framework.base.components") component
+        public final [Component](Component) component
         
     *   ### newColor
         
-        public final [Color](../../Color.html "class in i4Framework.base") newColor
+        public final [Color](Color) newColor
         
     
 *   Constructor Details
@@ -82,7 +82,7 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     *   ### ChangeBackgroundEvent
         
-        public ChangeBackgroundEvent([Component](../../components/Component.html "class in i4Framework.base.components") component, [Color](../../Color.html "class in i4Framework.base") newColor)
+        public ChangeBackgroundEvent([Component](Component) component, [Color](Color) newColor)
         
     
 *   Method Details
@@ -90,8 +90,8 @@ public class ChangeBackgroundEvent extends [SingleEvent](../SingleEvent.html "cl
     
     *   ### combine
         
-        public [SingleEvent](../SingleEvent.html "class in i4Framework.base.events") combine([SingleEvent](../SingleEvent.html "class in i4Framework.base.events") old)
+        public [SingleEvent](SingleEvent) combine([SingleEvent](SingleEvent) old)
         
         Specified by:
         
-        `[combine](../SingleEvent.html#combine(i4Framework.base.events.SingleEvent))` in class `[SingleEvent](../SingleEvent.html "class in i4Framework.base.events")`
+        `[combine](SingleEvent#combine(i4Framework.base.events.SingleEvent))` in class `[SingleEvent](SingleEvent)`

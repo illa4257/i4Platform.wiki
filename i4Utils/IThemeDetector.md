@@ -1,11 +1,11 @@
-Package [i4Utils.themeDetectors](package-summary.html)
+Package [i4Utils.themeDetectors](package-summary)
 
 Interface IThemeDetector
 ========================
 
 All Known Implementing Classes:
 
-`[DBusThemeDetector](DBusThemeDetector.html "class in i4Utils.themeDetectors")`
+`[DBusThemeDetector](DBusThemeDetector)`
 
 * * *
 
@@ -13,7 +13,7 @@ public interface IThemeDetector
 
 Deprecated.
 
-I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
+I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
 
 *   Method Summary
     --------------
@@ -32,7 +32,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
     
     Deprecated.
     
-    `[OS.Theme](../OS.Theme.html "enum class in i4Utils")`
+    `[OS.Theme](OS.Theme)`
     
     `[getCurrentTheme](#getCurrentTheme())()`
     
@@ -56,7 +56,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary.html) to `i4Framework`.
         
     *   ### getCurrentTheme
         
-        [OS.Theme](../OS.Theme.html "enum class in i4Utils") getCurrentTheme()
+        [OS.Theme](OS.Theme) getCurrentTheme()
         
         Deprecated.
         

@@ -1,15 +1,15 @@
-Package [i4Utils](package-summary.html)
+Package [i4Utils](package-summary)
 
 Class SyncVar<T>
 ================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Utils.SyncVar<T>
 
 * * *
 
-public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 *   Field Summary
     -------------
@@ -22,7 +22,7 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
     
     Description
     
-    `final [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+    `final [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`
     
     `[locker](#locker)`
     
@@ -37,7 +37,7 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
     
     `[SyncVar](#%3Cinit%3E())()`
     
-    `[SyncVar](#%3Cinit%3E(T))([T](SyncVar.html "type parameter in SyncVar") value)`
+    `[SyncVar](#%3Cinit%3E(T))([T](SyncVar) value)`
     
 *   Method Summary
     --------------
@@ -50,33 +50,33 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
     
     Description
     
-    `[T](SyncVar.html "type parameter in SyncVar")`
+    `[T](SyncVar)`
     
     `[get](#get())()`
     
-    `[T](SyncVar.html "type parameter in SyncVar")`
+    `[T](SyncVar)`
     
-    `[get](#get(T))([T](SyncVar.html "type parameter in SyncVar") alt)`
+    `[get](#get(T))([T](SyncVar) alt)`
     
-    `[T](SyncVar.html "type parameter in SyncVar")`
+    `[T](SyncVar)`
     
-    `[getAndSet](#getAndSet(T))([T](SyncVar.html "type parameter in SyncVar") value)`
-    
-    `void`
-    
-    `[set](#set(T))([T](SyncVar.html "type parameter in SyncVar") value)`
+    `[getAndSet](#getAndSet(T))([T](SyncVar) value)`
     
     `void`
     
-    `[setIfNull](#setIfNull(T))([T](SyncVar.html "type parameter in SyncVar") newValue)`
+    `[set](#set(T))([T](SyncVar) value)`
     
-    `[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `void`
+    
+    `[setIfNull](#setIfNull(T))([T](SyncVar) newValue)`
+    
+    `[String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[toString](#toString())()`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -84,7 +84,7 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
     
     *   ### locker
         
-        public final [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") locker
+        public final [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) locker
         
     
 *   Constructor Details
@@ -96,7 +96,7 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
         
     *   ### SyncVar
         
-        public SyncVar([T](SyncVar.html "type parameter in SyncVar") value)
+        public SyncVar([T](SyncVar) value)
         
     
 *   Method Details
@@ -104,23 +104,23 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
     
     *   ### set
         
-        public void set([T](SyncVar.html "type parameter in SyncVar") value)
+        public void set([T](SyncVar) value)
         
     *   ### setIfNull
         
-        public void setIfNull([T](SyncVar.html "type parameter in SyncVar") newValue)
+        public void setIfNull([T](SyncVar) newValue)
         
     *   ### getAndSet
         
-        public [T](SyncVar.html "type parameter in SyncVar") getAndSet([T](SyncVar.html "type parameter in SyncVar") value)
+        public [T](SyncVar) getAndSet([T](SyncVar) value)
         
     *   ### get
         
-        public [T](SyncVar.html "type parameter in SyncVar") get()
+        public [T](SyncVar) get()
         
     *   ### get
         
-        public [T](SyncVar.html "type parameter in SyncVar") get([T](SyncVar.html "type parameter in SyncVar") alt)
+        public [T](SyncVar) get([T](SyncVar) alt)
         
         Parameters:
         
@@ -132,8 +132,8 @@ public class SyncVar<T> extends [Object](https://docs.oracle.com/en/java/javase/
         
     *   ### toString
         
-        public [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") toString()
+        public [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) toString()
         
         Overrides:
         
-        `[toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang")` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+        `[toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString())` in class `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`

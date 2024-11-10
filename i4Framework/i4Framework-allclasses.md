@@ -7,78 +7,78 @@ Class
 
 Description
 
-[ActionEvent](i4Framework/base/events/input/ActionEvent.html "class in i4Framework.base.events.input")
+[ActionEvent](ActionEvent)
 
-[AddComponentEvent](i4Framework/base/events/components/AddComponentEvent.html "class in i4Framework.base.events.components")
+[AddComponentEvent](AddComponentEvent)
 
-[ATexture](i4Framework/base/ATexture.html "class in i4Framework.base")
+[ATexture](ATexture)
 
-[Button](i4Framework/base/components/Button.html "class in i4Framework.base.components")
+[Button](Button)
 
-[CenterWindowEvent](i4Framework/base/events/window/CenterWindowEvent.html "class in i4Framework.base.events.window")
+[CenterWindowEvent](CenterWindowEvent)
 
-[ChangeBackgroundEvent](i4Framework/base/events/window/ChangeBackgroundEvent.html "class in i4Framework.base.events.window")
+[ChangeBackgroundEvent](ChangeBackgroundEvent)
 
-[ChangePointEvent](i4Framework/base/events/components/ChangePointEvent.html "class in i4Framework.base.events.components")
+[ChangePointEvent](ChangePointEvent)
 
-[ChangeTextEvent](i4Framework/base/events/components/ChangeTextEvent.html "class in i4Framework.base.events.components")
+[ChangeTextEvent](ChangeTextEvent)
 
-[Color](i4Framework/base/Color.html "class in i4Framework.base")
+[Color](Color)
 
-[Component](i4Framework/base/components/Component.html "class in i4Framework.base.components")
+[Component](Component)
 
-[Container](i4Framework/base/components/Container.html "class in i4Framework.base.components")
+[Container](Container)
 
-[Context](i4Framework/base/Context.html "interface in i4Framework.base")
+[Context](Context)
 
-[Event](i4Framework/base/events/Event.html "class in i4Framework.base.events")
+[Event](Event)
 
-[EventListener](i4Framework/base/EventListener.html "interface in i4Framework.base")<[T](i4Framework/base/EventListener.html "type parameter in EventListener") extends [Event](i4Framework/base/events/Event.html "class in i4Framework.base.events")\>
+[EventListener](EventListener)<[T](EventListener) extends [Event](Event)\>
 
-[FileChooser](i4Framework/base/components/FileChooser.html "class in i4Framework.base.components")
+[FileChooser](FileChooser)
 
 Deprecated.
 
-[Framework](i4Framework/base/Framework.html "class in i4Framework.base")
+[Framework](Framework)
 
-[FrameworkWindow](i4Framework/base/FrameworkWindow.html "interface in i4Framework.base")
+[FrameworkWindow](FrameworkWindow)
 
-[HorizontalAlign](i4Framework/base/HorizontalAlign.html "enum class in i4Framework.base")
+[HorizontalAlign](HorizontalAlign)
 
-[Label](i4Framework/base/components/Label.html "class in i4Framework.base.components")
+[Label](Label)
 
-[MouseScrollEvent](i4Framework/base/events/input/MouseScrollEvent.html "class in i4Framework.base.events.input")
+[MouseScrollEvent](MouseScrollEvent)
 
-[Orientation](i4Framework/base/Orientation.html "enum class in i4Framework.base")
+[Orientation](Orientation)
 
-[Panel](i4Framework/base/components/Panel.html "class in i4Framework.base.components")
+[Panel](Panel)
 
-[Point](i4Framework/base/points/Point.html "class in i4Framework.base.points")
+[Point](Point)
 
-[PointAttach](i4Framework/base/points/PointAttach.html "class in i4Framework.base.points")
+[PointAttach](PointAttach)
 
-[PointSet](i4Framework/base/points/PointSet.html "class in i4Framework.base.points")
+[PointSet](PointSet)
 
-[PointSubtract](i4Framework/base/points/PointSubtract.html "class in i4Framework.base.points")
+[PointSubtract](PointSubtract)
 
-[RecalculateEvent](i4Framework/base/events/components/RecalculateEvent.html "class in i4Framework.base.events.components")
+[RecalculateEvent](RecalculateEvent)
 
-[RemoveComponentEvent](i4Framework/base/events/components/RemoveComponentEvent.html "class in i4Framework.base.events.components")
+[RemoveComponentEvent](RemoveComponentEvent)
 
-[RepaintEvent](i4Framework/base/events/components/RepaintEvent.html "class in i4Framework.base.events.components")
+[RepaintEvent](RepaintEvent)
 
-[ScrollBar](i4Framework/base/components/ScrollBar.html "class in i4Framework.base.components")
+[ScrollBar](ScrollBar)
 
-[ScrollBar.ScrollEvent](i4Framework/base/components/ScrollBar.ScrollEvent.html "class in i4Framework.base.components")
+[ScrollBar.ScrollEvent](ScrollBar.ScrollEvent)
 
-[ScrollPane](i4Framework/base/components/ScrollPane.html "class in i4Framework.base.components")
+[ScrollPane](ScrollPane)
 
-[SingleEvent](i4Framework/base/events/SingleEvent.html "class in i4Framework.base.events")
+[SingleEvent](SingleEvent)
 
-[Unit](i4Framework/base/Unit.html "enum class in i4Framework.base")
+[Unit](Unit)
 
-[Vector2D](i4Framework/base/Vector2D.html "class in i4Framework.base")
+[Vector2D](Vector2D)
 
-[VisibleEvent](i4Framework/base/events/VisibleEvent.html "class in i4Framework.base.events")
+[VisibleEvent](VisibleEvent)
 
-[Window](i4Framework/base/components/Window.html "class in i4Framework.base.components")
+[Window](Window)

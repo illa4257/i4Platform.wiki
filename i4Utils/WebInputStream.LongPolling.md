@@ -1,42 +1,42 @@
-Package [i4Utils.web](package-summary.html)
+Package [i4Utils.web](package-summary)
 
 Class WebInputStream.LongPolling
 ================================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[java.io.InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html "class or interface in java.io")
+[java.io.InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)
 
-[i4Utils.web.WebInputStream](WebInputStream.html "class in i4Utils.web")
+[i4Utils.web.WebInputStream](WebInputStream)
 
 i4Utils.web.WebInputStream.LongPolling
 
 All Implemented Interfaces:
 
-`[Closeable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/Closeable.html "class or interface in java.io")`, `[AutoCloseable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/AutoCloseable.html "class or interface in java.lang")`
+`[Closeable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/Closeable.html)`, `[AutoCloseable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/AutoCloseable.html)`
 
 Enclosing class:
 
-[WebInputStream](WebInputStream.html "class in i4Utils.web")
+[WebInputStream](WebInputStream)
 
 * * *
 
-public static class WebInputStream.LongPolling extends [WebInputStream](WebInputStream.html "class in i4Utils.web")
+public static class WebInputStream.LongPolling extends [WebInputStream](WebInputStream)
 
 *   Nested Class Summary
     --------------------
     
-    Nested classes/interfaces inherited from class i4Utils.web.[WebInputStream](WebInputStream.html "class in i4Utils.web")
+    Nested classes/interfaces inherited from class i4Utils.web.[WebInputStream](WebInputStream)
     -----------------------------------------------------------------------------------------------------------------------
     
-    `[WebInputStream.Chunked](WebInputStream.Chunked.html "class in i4Utils.web"), [WebInputStream.LongPolling](WebInputStream.LongPolling.html "class in i4Utils.web")`
+    `[WebInputStream.Chunked](WebInputStream.Chunked), [WebInputStream.LongPolling](WebInputStream.LongPolling)`
     
 *   Field Summary
     -------------
     
-    ### Fields inherited from class i4Utils.web.[WebInputStream](WebInputStream.html "class in i4Utils.web")
+    ### Fields inherited from class i4Utils.web.[WebInputStream](WebInputStream)
     
-    `[inputStream](WebInputStream.html#inputStream)`
+    `[inputStream](WebInputStream#inputStream)`
     
 *   Constructor Summary
     -------------------
@@ -47,7 +47,7 @@ public static class WebInputStream.LongPolling extends [WebInputStream](WebInput
     
     Description
     
-    `[LongPolling](#%3Cinit%3E(java.io.InputStream,int))([InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html "class or interface in java.io") inputStream, int length)`
+    `[LongPolling](#%3Cinit%3E(java.io.InputStream,int))([InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html) inputStream, int length)`
     
 *   Method Summary
     --------------
@@ -68,17 +68,17 @@ public static class WebInputStream.LongPolling extends [WebInputStream](WebInput
     
     `[read](#read(byte%5B%5D,int,int))(byte[] bytes, int i, int i1)`
     
-    ### Methods inherited from class i4Utils.web.[WebInputStream](WebInputStream.html "class in i4Utils.web")
+    ### Methods inherited from class i4Utils.web.[WebInputStream](WebInputStream)
     
-    `[close](WebInputStream.html#close())`
+    `[close](WebInputStream#close())`
     
-    ### Methods inherited from class java.io.[InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html "class or interface in java.io")
+    ### Methods inherited from class java.io.[InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)
     
-    `[available](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#available() "class or interface in java.io"), [mark](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#mark(int) "class or interface in java.io"), [markSupported](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#markSupported() "class or interface in java.io"), [nullInputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#nullInputStream() "class or interface in java.io"), [read](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#read(byte%5B%5D) "class or interface in java.io"), [readAllBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readAllBytes() "class or interface in java.io"), [readNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readNBytes(byte%5B%5D,int,int) "class or interface in java.io"), [readNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readNBytes(int) "class or interface in java.io"), [reset](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#reset() "class or interface in java.io"), [skip](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#skip(long) "class or interface in java.io"), [skipNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#skipNBytes(long) "class or interface in java.io"), [transferTo](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#transferTo(java.io.OutputStream) "class or interface in java.io")`
+    `[available](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#available()), [mark](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#mark(int)), [markSupported](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#markSupported()), [nullInputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#nullInputStream()), [read](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#read(byte%5B%5D)), [readAllBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readAllBytes()), [readNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readNBytes(byte%5B%5D,int,int)), [readNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#readNBytes(int)), [reset](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#reset()), [skip](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#skip(long)), [skipNBytes](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#skipNBytes(long)), [transferTo](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html#transferTo(java.io.OutputStream))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Constructor Details
@@ -86,7 +86,7 @@ public static class WebInputStream.LongPolling extends [WebInputStream](WebInput
     
     *   ### LongPolling
         
-        public LongPolling([InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html "class or interface in java.io") inputStream, int length)
+        public LongPolling([InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html) inputStream, int length)
         
     
 *   Method Details
@@ -94,24 +94,24 @@ public static class WebInputStream.LongPolling extends [WebInputStream](WebInput
     
     *   ### read
         
-        public int read() throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")
+        public int read() throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)
         
         Overrides:
         
-        `[read](WebInputStream.html#read())` in class `[WebInputStream](WebInputStream.html "class in i4Utils.web")`
+        `[read](WebInputStream#read())` in class `[WebInputStream](WebInputStream)`
         
         Throws:
         
-        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")`
+        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)`
         
     *   ### read
         
-        public int read(byte\[\] bytes, int i, int i1) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")
+        public int read(byte\[\] bytes, int i, int i1) throws [IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)
         
         Overrides:
         
-        `[read](WebInputStream.html#read(byte%5B%5D,int,int))` in class `[WebInputStream](WebInputStream.html "class in i4Utils.web")`
+        `[read](WebInputStream#read(byte%5B%5D,int,int))` in class `[WebInputStream](WebInputStream)`
         
         Throws:
         
-        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html "class or interface in java.io")`
+        `[IOException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html)`

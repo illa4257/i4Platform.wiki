@@ -1,9 +1,9 @@
-Package [i4Framework.base.components](package-summary.html)
+Package [i4Framework.base.components](package-summary)
 
 Class Component
 ===============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Framework.base.components.Component
 
@@ -13,11 +13,11 @@ All Implemented Interfaces:
 
 Direct Known Subclasses:
 
-`[Button](Button.html "class in i4Framework.base.components")`, `[Container](Container.html "class in i4Framework.base.components")`, `[Label](Label.html "class in i4Framework.base.components")`, `[ScrollBar](ScrollBar.html "class in i4Framework.base.components")`
+`[Button](Button)`, `[Container](Container)`, `[Label](Label)`, `[ScrollBar](ScrollBar)`
 
 * * *
 
-public class Component extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") implements i4Utils.IDestructor
+public class Component extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) implements i4Utils.IDestructor
 
 *   Field Summary
     -------------
@@ -30,27 +30,27 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     Description
     
-    `final [PointSet](../points/PointSet.html "class in i4Framework.base.points")`
+    `final [PointSet](PointSet)`
     
     `[endX](#endX)`
     
-    `final [PointSet](../points/PointSet.html "class in i4Framework.base.points")`
+    `final [PointSet](PointSet)`
     
     `[endY](#endY)`
     
-    `final [Point](../points/Point.html "class in i4Framework.base.points")`
+    `final [Point](Point)`
     
     `[height](#height)`
     
-    `final [PointSet](../points/PointSet.html "class in i4Framework.base.points")`
+    `final [PointSet](PointSet)`
     
     `[startX](#startX)`
     
-    `final [PointSet](../points/PointSet.html "class in i4Framework.base.points")`
+    `final [PointSet](PointSet)`
     
     `[startY](#startY)`
     
-    `final [Point](../points/Point.html "class in i4Framework.base.points")`
+    `final [Point](Point)`
     
     `[width](#width)`
     
@@ -76,15 +76,15 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     Description
     
-    `<T extends [Event](../events/Event.html "class in i4Framework.base.events")>  
-    [EventListener](../EventListener.html "interface in i4Framework.base")<T>`
+    `<T extends [Event](Event)>  
+    [EventListener](EventListener)<T>`
     
-    `[addDirectEventListener](#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener))([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html "class or interface in java.lang")<T> eventType, [EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)`
+    `[addDirectEventListener](#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener))([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)<T> eventType, [EventListener](EventListener)<T> listener)`
     
-    `<T extends [Event](../events/Event.html "class in i4Framework.base.events")>  
-    [EventListener](../EventListener.html "interface in i4Framework.base")<T>`
+    `<T extends [Event](Event)>  
+    [EventListener](EventListener)<T>`
     
-    `[addEventListener](#addEventListener(java.lang.Class,i4Framework.base.EventListener))([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html "class or interface in java.lang")<T> eventType, [EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)`
+    `[addEventListener](#addEventListener(java.lang.Class,i4Framework.base.EventListener))([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)<T> eventType, [EventListener](EventListener)<T> listener)`
     
     `int`
     
@@ -96,17 +96,17 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `void`
     
-    `[fire](#fire(i4Framework.base.events.Event))([Event](../events/Event.html "class in i4Framework.base.events") event)`
+    `[fire](#fire(i4Framework.base.events.Event))([Event](Event) event)`
     
     `void`
     
-    `[fireLater](#fireLater(i4Framework.base.events.Event))([Event](../events/Event.html "class in i4Framework.base.events") event)`
+    `[fireLater](#fireLater(i4Framework.base.events.Event))([Event](Event) event)`
     
     `int`
     
     `[getLinkNumber](#getLinkNumber())()`
     
-    `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")`
+    `[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)`
     
     `[getLocker](#getLocker())()`
     
@@ -116,11 +116,11 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `void`
     
-    `[invokeAndWait](#invokeAndWait(java.lang.Runnable))([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html "class or interface in java.lang") runnable)`
+    `[invokeAndWait](#invokeAndWait(java.lang.Runnable))([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html) runnable)`
     
     `void`
     
-    `[invokeLater](#invokeLater(java.lang.Runnable))([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html "class or interface in java.lang") runnable)`
+    `[invokeLater](#invokeLater(java.lang.Runnable))([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html) runnable)`
     
     `boolean`
     
@@ -136,17 +136,17 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `void`
     
-    `[paint](#paint(i4Framework.base.Context))([Context](../Context.html "interface in i4Framework.base") context)`
+    `[paint](#paint(i4Framework.base.Context))([Context](Context) context)`
     
-    `<T extends [Event](../events/Event.html "class in i4Framework.base.events")>  
+    `<T extends [Event](Event)>  
     boolean`
     
-    `[removeDirectEventListener](#removeDirectEventListener(i4Framework.base.EventListener))([EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)`
+    `[removeDirectEventListener](#removeDirectEventListener(i4Framework.base.EventListener))([EventListener](EventListener)<T> listener)`
     
-    `<T extends [Event](../events/Event.html "class in i4Framework.base.events")>  
+    `<T extends [Event](Event)>  
     boolean`
     
-    `[removeEventListener](#removeEventListener(i4Framework.base.EventListener))([EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)`
+    `[removeEventListener](#removeEventListener(i4Framework.base.EventListener))([EventListener](EventListener)<T> listener)`
     
     `void`
     
@@ -154,11 +154,11 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `void`
     
-    `[setEndX](#setEndX(i4Framework.base.points.Point))([Point](../points/Point.html "class in i4Framework.base.points") point)`
+    `[setEndX](#setEndX(i4Framework.base.points.Point))([Point](Point) point)`
     
     `void`
     
-    `[setEndY](#setEndY(i4Framework.base.points.Point))([Point](../points/Point.html "class in i4Framework.base.points") point)`
+    `[setEndY](#setEndY(i4Framework.base.points.Point))([Point](Point) point)`
     
     `void`
     
@@ -174,11 +174,11 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `void`
     
-    `[setStartX](#setStartX(i4Framework.base.points.Point))([Point](../points/Point.html "class in i4Framework.base.points") point)`
+    `[setStartX](#setStartX(i4Framework.base.points.Point))([Point](Point) point)`
     
     `void`
     
-    `[setStartY](#setStartY(i4Framework.base.points.Point))([Point](../points/Point.html "class in i4Framework.base.points") point)`
+    `[setStartY](#setStartY(i4Framework.base.points.Point))([Point](Point) point)`
     
     `void`
     
@@ -196,9 +196,9 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     `[setY](#setY(float))(float y)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
     ### Methods inherited from interface i4Utils.IDestructor
     
@@ -210,27 +210,27 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
     
     *   ### startX
         
-        public final [PointSet](../points/PointSet.html "class in i4Framework.base.points") startX
+        public final [PointSet](PointSet) startX
         
     *   ### startY
         
-        public final [PointSet](../points/PointSet.html "class in i4Framework.base.points") startY
+        public final [PointSet](PointSet) startY
         
     *   ### endX
         
-        public final [PointSet](../points/PointSet.html "class in i4Framework.base.points") endX
+        public final [PointSet](PointSet) endX
         
     *   ### endY
         
-        public final [PointSet](../points/PointSet.html "class in i4Framework.base.points") endY
+        public final [PointSet](PointSet) endY
         
     *   ### width
         
-        public final [Point](../points/Point.html "class in i4Framework.base.points") width
+        public final [Point](Point) width
         
     *   ### height
         
-        public final [Point](../points/Point.html "class in i4Framework.base.points") height
+        public final [Point](Point) height
         
     
 *   Constructor Details
@@ -286,7 +286,7 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
         
     *   ### getLocker
         
-        public [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang") getLocker()
+        public [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html) getLocker()
         
     *   ### invokeAll
         
@@ -294,39 +294,39 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
         
     *   ### invokeLater
         
-        public void invokeLater([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html "class or interface in java.lang") runnable)
+        public void invokeLater([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html) runnable)
         
     *   ### invokeAndWait
         
-        public void invokeAndWait([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html "class or interface in java.lang") runnable) throws [InterruptedException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/InterruptedException.html "class or interface in java.lang")
+        public void invokeAndWait([Runnable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Runnable.html) runnable) throws [InterruptedException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/InterruptedException.html)
         
         Throws:
         
-        `[InterruptedException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/InterruptedException.html "class or interface in java.lang")`
+        `[InterruptedException](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/InterruptedException.html)`
         
     *   ### addEventListener
         
-        public <T extends [Event](../events/Event.html "class in i4Framework.base.events")\> [EventListener](../EventListener.html "interface in i4Framework.base")<T> addEventListener([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html "class or interface in java.lang")<T> eventType, [EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)
+        public <T extends [Event](Event)\> [EventListener](EventListener)<T> addEventListener([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)<T> eventType, [EventListener](EventListener)<T> listener)
         
     *   ### addDirectEventListener
         
-        public <T extends [Event](../events/Event.html "class in i4Framework.base.events")\> [EventListener](../EventListener.html "interface in i4Framework.base")<T> addDirectEventListener([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html "class or interface in java.lang")<T> eventType, [EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)
+        public <T extends [Event](Event)\> [EventListener](EventListener)<T> addDirectEventListener([Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)<T> eventType, [EventListener](EventListener)<T> listener)
         
     *   ### removeEventListener
         
-        public <T extends [Event](../events/Event.html "class in i4Framework.base.events")\> boolean removeEventListener([EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)
+        public <T extends [Event](Event)\> boolean removeEventListener([EventListener](EventListener)<T> listener)
         
     *   ### removeDirectEventListener
         
-        public <T extends [Event](../events/Event.html "class in i4Framework.base.events")\> boolean removeDirectEventListener([EventListener](../EventListener.html "interface in i4Framework.base")<T> listener)
+        public <T extends [Event](Event)\> boolean removeDirectEventListener([EventListener](EventListener)<T> listener)
         
     *   ### fire
         
-        public void fire([Event](../events/Event.html "class in i4Framework.base.events") event)
+        public void fire([Event](Event) event)
         
     *   ### fireLater
         
-        public void fireLater([Event](../events/Event.html "class in i4Framework.base.events") event)
+        public void fireLater([Event](Event) event)
         
     *   ### repaint
         
@@ -342,19 +342,19 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
         
     *   ### setStartX
         
-        public void setStartX([Point](../points/Point.html "class in i4Framework.base.points") point)
+        public void setStartX([Point](Point) point)
         
     *   ### setStartY
         
-        public void setStartY([Point](../points/Point.html "class in i4Framework.base.points") point)
+        public void setStartY([Point](Point) point)
         
     *   ### setEndX
         
-        public void setEndX([Point](../points/Point.html "class in i4Framework.base.points") point)
+        public void setEndX([Point](Point) point)
         
     *   ### setEndY
         
-        public void setEndY([Point](../points/Point.html "class in i4Framework.base.points") point)
+        public void setEndY([Point](Point) point)
         
     *   ### setX
         
@@ -382,4 +382,4 @@ public class Component extends [Object](https://docs.oracle.com/en/java/javase/1
         
     *   ### paint
         
-        public void paint([Context](../Context.html "interface in i4Framework.base") context)
+        public void paint([Context](Context) context)

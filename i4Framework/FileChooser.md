@@ -1,25 +1,25 @@
-Package [i4Framework.base.components](package-summary.html)
+Package [i4Framework.base.components](package-summary)
 
 Class FileChooser
 =================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.components.Component](Component.html "class in i4Framework.base.components")
+[i4Framework.base.components.Component](Component)
 
-[i4Framework.base.components.Container](Container.html "class in i4Framework.base.components")
+[i4Framework.base.components.Container](Container)
 
-[i4Framework.base.components.Window](Window.html "class in i4Framework.base.components")
+[i4Framework.base.components.Window](Window)
 
 i4Framework.base.components.FileChooser
 
 All Implemented Interfaces:
 
-`i4Utils.IDestructor`, `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")>`
+`i4Utils.IDestructor`, `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)>`
 
 * * *
 
-public class FileChooser extends [Window](Window.html "class in i4Framework.base.components")
+public class FileChooser extends [Window](Window)
 
 Deprecated.
 
@@ -34,39 +34,39 @@ Deprecated.
     
     Description
     
-    `final [Button](Button.html "class in i4Framework.base.components")`
+    `final [Button](Button)`
     
     `[confirm](#confirm)`
     
     Deprecated.
     
-    `final [Container](Container.html "class in i4Framework.base.components")`
+    `final [Container](Container)`
     
     `[container](#container)`
     
     Deprecated.
     
-    `final [Framework](../Framework.html "class in i4Framework.base")`
+    `final [Framework](Framework)`
     
     `[framework](#framework)`
     
     Deprecated.
     
-    `final [FrameworkWindow](../FrameworkWindow.html "interface in i4Framework.base")`
+    `final [FrameworkWindow](FrameworkWindow)`
     
     `[frameworkWindow](#frameworkWindow)`
     
     Deprecated.
     
-    `final [ScrollPane](ScrollPane.html "class in i4Framework.base.components")`
+    `final [ScrollPane](ScrollPane)`
     
     `[pane](#pane)`
     
     Deprecated.
     
-    ### Fields inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Fields inherited from class i4Framework.base.components.[Component](Component)
     
-    `[endX](Component.html#endX), [endY](Component.html#endY), [height](Component.html#height), [startX](Component.html#startX), [startY](Component.html#startY), [width](Component.html#width)`
+    `[endX](Component#endX), [endY](Component#endY), [height](Component#height), [startX](Component#startX), [startY](Component#startY), [width](Component#width)`
     
 *   Constructor Summary
     -------------------
@@ -77,7 +77,7 @@ Deprecated.
     
     Description
     
-    `[FileChooser](#%3Cinit%3E(i4Framework.base.Framework))([Framework](../Framework.html "class in i4Framework.base") framework)`
+    `[FileChooser](#%3Cinit%3E(i4Framework.base.Framework))([Framework](Framework) framework)`
     
     Deprecated.
     
@@ -94,7 +94,7 @@ Deprecated.
     
     `void`
     
-    `[setCurrentDir](#setCurrentDir(java.io.File))([File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html "class or interface in java.io") dir)`
+    `[setCurrentDir](#setCurrentDir(java.io.File))([File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html) dir)`
     
     Deprecated.
     
@@ -104,21 +104,21 @@ Deprecated.
     
     Deprecated.
     
-    ### Methods inherited from class i4Framework.base.components.[Window](Window.html "class in i4Framework.base.components")
+    ### Methods inherited from class i4Framework.base.components.[Window](Window)
     
-    `[center](Window.html#center()), [getBackground](Window.html#getBackground()), [getTitle](Window.html#getTitle()), [paint](Window.html#paint(i4Framework.base.Context)), [setBackground](Window.html#setBackground(i4Framework.base.Color)), [setTitle](Window.html#setTitle(java.lang.String))`
+    `[center](Window#center()), [getBackground](Window#getBackground()), [getTitle](Window#getTitle()), [paint](Window#paint(i4Framework.base.Context)), [setBackground](Window#setBackground(i4Framework.base.Color)), [setTitle](Window#setTitle(java.lang.String))`
     
-    ### Methods inherited from class i4Framework.base.components.[Container](Container.html "class in i4Framework.base.components")
+    ### Methods inherited from class i4Framework.base.components.[Container](Container)
     
-    `[add](Container.html#add(i4Framework.base.components.Component)), [clear](Container.html#clear()), [contains](Container.html#contains(i4Framework.base.components.Component)), [forEach](Container.html#forEach(java.util.function.Consumer)), [invokeAll](Container.html#invokeAll()), [iterator](Container.html#iterator()), [paintComponents](Container.html#paintComponents(i4Framework.base.Context)), [remove](Container.html#remove(i4Framework.base.components.Component)), [spliterator](Container.html#spliterator())`
+    `[add](Container#add(i4Framework.base.components.Component)), [clear](Container#clear()), [contains](Container#contains(i4Framework.base.components.Component)), [forEach](Container#forEach(java.util.function.Consumer)), [invokeAll](Container#invokeAll()), [iterator](Container#iterator()), [paintComponents](Container#paintComponents(i4Framework.base.Context)), [remove](Container#remove(i4Framework.base.components.Component)), [spliterator](Container#spliterator())`
     
-    ### Methods inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Methods inherited from class i4Framework.base.components.[Component](Component)
     
-    `[addDirectEventListener](Component.html#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component.html#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component.html#addLinkNumber()), [decLinkNumber](Component.html#decLinkNumber()), [fire](Component.html#fire(i4Framework.base.events.Event)), [fireLater](Component.html#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component.html#getLinkNumber()), [getLocker](Component.html#getLocker()), [invokeAndWait](Component.html#invokeAndWait(java.lang.Runnable)), [invokeLater](Component.html#invokeLater(java.lang.Runnable)), [isVisible](Component.html#isVisible()), [onConstruct](Component.html#onConstruct()), [onDestruct](Component.html#onDestruct()), [removeDirectEventListener](Component.html#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component.html#removeEventListener(i4Framework.base.EventListener)), [repaint](Component.html#repaint()), [setEndX](Component.html#setEndX(i4Framework.base.points.Point)), [setEndY](Component.html#setEndY(i4Framework.base.points.Point)), [setHeight](Component.html#setHeight(float)), [setLocation](Component.html#setLocation(float,float)), [setSize](Component.html#setSize(float,float)), [setStartX](Component.html#setStartX(i4Framework.base.points.Point)), [setStartY](Component.html#setStartY(i4Framework.base.points.Point)), [setVisible](Component.html#setVisible(boolean)), [setWidth](Component.html#setWidth(float)), [setX](Component.html#setX(float)), [setY](Component.html#setY(float))`
+    `[addDirectEventListener](Component#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component#addLinkNumber()), [decLinkNumber](Component#decLinkNumber()), [fire](Component#fire(i4Framework.base.events.Event)), [fireLater](Component#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component#getLinkNumber()), [getLocker](Component#getLocker()), [invokeAndWait](Component#invokeAndWait(java.lang.Runnable)), [invokeLater](Component#invokeLater(java.lang.Runnable)), [isVisible](Component#isVisible()), [onConstruct](Component#onConstruct()), [onDestruct](Component#onDestruct()), [removeDirectEventListener](Component#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component#removeEventListener(i4Framework.base.EventListener)), [repaint](Component#repaint()), [setEndX](Component#setEndX(i4Framework.base.points.Point)), [setEndY](Component#setEndY(i4Framework.base.points.Point)), [setHeight](Component#setHeight(float)), [setLocation](Component#setLocation(float,float)), [setSize](Component#setSize(float,float)), [setStartX](Component#setStartX(i4Framework.base.points.Point)), [setStartY](Component#setStartY(i4Framework.base.points.Point)), [setVisible](Component#setVisible(boolean)), [setWidth](Component#setWidth(float)), [setX](Component#setX(float)), [setY](Component#setY(float))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
     ### Methods inherited from interface i4Utils.IDestructor
     
@@ -130,31 +130,31 @@ Deprecated.
     
     *   ### framework
         
-        public final [Framework](../Framework.html "class in i4Framework.base") framework
+        public final [Framework](Framework) framework
         
         Deprecated.
         
     *   ### frameworkWindow
         
-        public final [FrameworkWindow](../FrameworkWindow.html "interface in i4Framework.base") frameworkWindow
+        public final [FrameworkWindow](FrameworkWindow) frameworkWindow
         
         Deprecated.
         
     *   ### confirm
         
-        public final [Button](Button.html "class in i4Framework.base.components") confirm
+        public final [Button](Button) confirm
         
         Deprecated.
         
     *   ### pane
         
-        public final [ScrollPane](ScrollPane.html "class in i4Framework.base.components") pane
+        public final [ScrollPane](ScrollPane) pane
         
         Deprecated.
         
     *   ### container
         
-        public final [Container](Container.html "class in i4Framework.base.components") container
+        public final [Container](Container) container
         
         Deprecated.
         
@@ -164,7 +164,7 @@ Deprecated.
     
     *   ### FileChooser
         
-        public FileChooser([Framework](../Framework.html "class in i4Framework.base") framework)
+        public FileChooser([Framework](Framework) framework)
         
         Deprecated.
         
@@ -174,7 +174,7 @@ Deprecated.
     
     *   ### setCurrentDir
         
-        public void setCurrentDir([File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html "class or interface in java.io") dir)
+        public void setCurrentDir([File](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/File.html) dir)
         
         Deprecated.
         

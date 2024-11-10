@@ -1,19 +1,19 @@
-Package [i4Framework.base.events.components](package-summary.html)
+Package [i4Framework.base.events.components](package-summary)
 
 Class ChangeTextEvent
 =====================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.events.Event](../Event.html "class in i4Framework.base.events")
+[i4Framework.base.events.Event](Event)
 
-[i4Framework.base.events.SingleEvent](../SingleEvent.html "class in i4Framework.base.events")
+[i4Framework.base.events.SingleEvent](SingleEvent)
 
 i4Framework.base.events.components.ChangeTextEvent
 
 * * *
 
-public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in i4Framework.base.events")
+public class ChangeTextEvent extends [SingleEvent](SingleEvent)
 
 *   Field Summary
     -------------
@@ -26,11 +26,11 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     Description
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[newValue](#newValue)`
     
-    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang")`
+    `final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html)`
     
     `[oldValue](#oldValue)`
     
@@ -43,7 +43,7 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     Description
     
-    `[ChangeTextEvent](#%3Cinit%3E(java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") oldValue, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") newValue)`
+    `[ChangeTextEvent](#%3Cinit%3E(java.lang.String,java.lang.String))([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) oldValue, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) newValue)`
     
 *   Method Summary
     --------------
@@ -56,13 +56,13 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     Description
     
-    `[SingleEvent](../SingleEvent.html "class in i4Framework.base.events")`
+    `[SingleEvent](SingleEvent)`
     
-    `[combine](#combine(i4Framework.base.events.SingleEvent))([SingleEvent](../SingleEvent.html "class in i4Framework.base.events") old)`
+    `[combine](#combine(i4Framework.base.events.SingleEvent))([SingleEvent](SingleEvent) old)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -70,11 +70,11 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     *   ### oldValue
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") oldValue
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) oldValue
         
     *   ### newValue
         
-        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") newValue
+        public final [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) newValue
         
     
 *   Constructor Details
@@ -82,7 +82,7 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     *   ### ChangeTextEvent
         
-        public ChangeTextEvent([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") oldValue, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html "class or interface in java.lang") newValue)
+        public ChangeTextEvent([String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) oldValue, [String](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html) newValue)
         
     
 *   Method Details
@@ -90,8 +90,8 @@ public class ChangeTextEvent extends [SingleEvent](../SingleEvent.html "class in
     
     *   ### combine
         
-        public [SingleEvent](../SingleEvent.html "class in i4Framework.base.events") combine([SingleEvent](../SingleEvent.html "class in i4Framework.base.events") old)
+        public [SingleEvent](SingleEvent) combine([SingleEvent](SingleEvent) old)
         
         Specified by:
         
-        `[combine](../SingleEvent.html#combine(i4Framework.base.events.SingleEvent))` in class `[SingleEvent](../SingleEvent.html "class in i4Framework.base.events")`
+        `[combine](SingleEvent#combine(i4Framework.base.events.SingleEvent))` in class `[SingleEvent](SingleEvent)`

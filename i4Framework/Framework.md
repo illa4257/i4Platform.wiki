@@ -1,15 +1,15 @@
-Package [i4Framework.base](package-summary.html)
+Package [i4Framework.base](package-summary)
 
 Class Framework
 ===============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Framework.base.Framework
 
 * * *
 
-public abstract class Framework extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+public abstract class Framework extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 *   Constructor Summary
     -------------------
@@ -35,23 +35,23 @@ public abstract class Framework extends [Object](https://docs.oracle.com/en/java
     
     `static boolean`
     
-    `[isThread](#isThread(i4Framework.base.components.Component))([Component](components/Component.html "class in i4Framework.base.components") component)`
+    `[isThread](#isThread(i4Framework.base.components.Component))([Component](Component) component)`
     
     `abstract boolean`
     
-    `[isUIThread](#isUIThread(i4Framework.base.components.Component))([Component](components/Component.html "class in i4Framework.base.components") component)`
+    `[isUIThread](#isUIThread(i4Framework.base.components.Component))([Component](Component) component)`
     
-    `abstract [FrameworkWindow](FrameworkWindow.html "interface in i4Framework.base")`
+    `abstract [FrameworkWindow](FrameworkWindow)`
     
-    `[newWindow](#newWindow(i4Framework.base.components.Window))([Window](components/Window.html "class in i4Framework.base.components") window)`
+    `[newWindow](#newWindow(i4Framework.base.components.Window))([Window](Window) window)`
     
     `static void`
     
-    `[registerFramework](#registerFramework(i4Framework.base.Framework))([Framework](Framework.html "class in i4Framework.base") framework)`
+    `[registerFramework](#registerFramework(i4Framework.base.Framework))([Framework](Framework) framework)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Constructor Details
@@ -67,16 +67,16 @@ public abstract class Framework extends [Object](https://docs.oracle.com/en/java
     
     *   ### registerFramework
         
-        public static void registerFramework([Framework](Framework.html "class in i4Framework.base") framework)
+        public static void registerFramework([Framework](Framework) framework)
         
     *   ### isThread
         
-        public static boolean isThread([Component](components/Component.html "class in i4Framework.base.components") component)
+        public static boolean isThread([Component](Component) component)
         
     *   ### isUIThread
         
-        public abstract boolean isUIThread([Component](components/Component.html "class in i4Framework.base.components") component)
+        public abstract boolean isUIThread([Component](Component) component)
         
     *   ### newWindow
         
-        public abstract [FrameworkWindow](FrameworkWindow.html "interface in i4Framework.base") newWindow([Window](components/Window.html "class in i4Framework.base.components") window)
+        public abstract [FrameworkWindow](FrameworkWindow) newWindow([Window](Window) window)

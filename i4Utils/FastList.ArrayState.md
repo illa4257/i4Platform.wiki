@@ -1,25 +1,25 @@
-Package [i4Utils](package-summary.html)
+Package [i4Utils](package-summary)
 
 Class FastList.ArrayState<E>
 ============================
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Utils.FastList.State](FastList.State.html "class in i4Utils")<E>
+[i4Utils.FastList.State](FastList.State)<E>
 
 i4Utils.FastList.ArrayState<E>
 
 All Implemented Interfaces:
 
-`[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<E>`
+`[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<E>`
 
 Enclosing class:
 
-[FastList](FastList.html "class in i4Utils")<[E](FastList.html "type parameter in FastList")\>
+[FastList](FastList)<[E](FastList)\>
 
 * * *
 
-public static class FastList.ArrayState<E> extends [FastList.State](FastList.State.html "class in i4Utils")<E>
+public static class FastList.ArrayState<E> extends [FastList.State](FastList.State)<E>
 
 *   Field Summary
     -------------
@@ -32,7 +32,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     Description
     
-    `final [E](FastList.ArrayState.html "type parameter in FastList.ArrayState")[]`
+    `final [E](FastList.ArrayState)[]`
     
     `[elements](#elements)`
     
@@ -45,9 +45,9 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     Description
     
-    `[ArrayState](#%3Cinit%3E(E%5B%5D))([E](FastList.ArrayState.html "type parameter in FastList.ArrayState")[] array)`
+    `[ArrayState](#%3Cinit%3E(E%5B%5D))([E](FastList.ArrayState)[] array)`
     
-    `[ArrayState](#%3Cinit%3E(i4Utils.FastList.State))([FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")> state)`
+    `[ArrayState](#%3Cinit%3E(i4Utils.FastList.State))([FastList.State](FastList.State)<[E](FastList.ArrayState)> state)`
     
 *   Method Summary
     --------------
@@ -60,7 +60,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     Description
     
-    `[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")`
+    `[E](FastList.ArrayState)`
     
     `[get](#get(int))(int index)`
     
@@ -68,11 +68,11 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     `[isEmpty](#isEmpty())()`
     
-    `[Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html "class or interface in java.util")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+    `[Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html)<[E](FastList.ArrayState)>`
     
     `[iterator](#iterator())()`
     
-    `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+    `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
     
     `[optimize](#optimize())()`
     
@@ -80,17 +80,17 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     `[size](#size())()`
     
-    ### Methods inherited from class i4Utils.[FastList.State](FastList.State.html "class in i4Utils")
+    ### Methods inherited from class i4Utils.[FastList.State](FastList.State)
     
-    `[toArray](FastList.State.html#toArray())`
+    `[toArray](FastList.State#toArray())`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
-    ### Methods inherited from interface java.lang.[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")
+    ### Methods inherited from interface java.lang.[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)
     
-    `[forEach](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#forEach(java.util.function.Consumer) "class or interface in java.lang"), [spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#spliterator() "class or interface in java.lang")`
+    `[forEach](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#forEach(java.util.function.Consumer)), [spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#spliterator())`
     
 
 *   Field Details
@@ -98,7 +98,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     *   ### elements
         
-        public final [E](FastList.ArrayState.html "type parameter in FastList.ArrayState")\[\] elements
+        public final [E](FastList.ArrayState)\[\] elements
         
     
 *   Constructor Details
@@ -106,11 +106,11 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     *   ### ArrayState
         
-        public ArrayState([E](FastList.ArrayState.html "type parameter in FastList.ArrayState")\[\] array)
+        public ArrayState([E](FastList.ArrayState)\[\] array)
         
     *   ### ArrayState
         
-        public ArrayState([FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")\> state)
+        public ArrayState([FastList.State](FastList.State)<[E](FastList.ArrayState)\> state)
         
     
 *   Method Details
@@ -122,7 +122,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[isEmpty](FastList.State.html#isEmpty())` in class `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[isEmpty](FastList.State#isEmpty())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### size
         
@@ -130,32 +130,32 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[size](FastList.State.html#size())` in class `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[size](FastList.State#size())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### get
         
-        public [E](FastList.ArrayState.html "type parameter in FastList.ArrayState") get(int index)
+        public [E](FastList.ArrayState) get(int index)
         
         Overrides:
         
-        `[get](FastList.State.html#get(int))` in class `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[get](FastList.State#get(int))` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### iterator
         
-        public [Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html "class or interface in java.util")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")\> iterator()
+        public [Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html)<[E](FastList.ArrayState)\> iterator()
         
         Specified by:
         
-        `[iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#iterator() "class or interface in java.lang")` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#iterator())` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[E](FastList.ArrayState)>`
         
         Overrides:
         
-        `[iterator](FastList.State.html#iterator())` in class `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[iterator](FastList.State#iterator())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### optimize
         
-        public [FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")\> optimize()
+        public [FastList.State](FastList.State)<[E](FastList.ArrayState)\> optimize()
         
         Overrides:
         
-        `[optimize](FastList.State.html#optimize())` in class `[FastList.State](FastList.State.html "class in i4Utils")<[E](FastList.ArrayState.html "type parameter in FastList.ArrayState")>`
+        `[optimize](FastList.State#optimize())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`

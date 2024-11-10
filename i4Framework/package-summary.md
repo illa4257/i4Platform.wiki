@@ -11,11 +11,11 @@ package i4Framework.base
     
     Description
     
-    [i4Framework.base.components](components/package-summary.html)
+    [i4Framework.base.components](package-summary)
     
-    [i4Framework.base.events](events/package-summary.html)
+    [i4Framework.base.events](package-summary)
     
-    [i4Framework.base.points](points/package-summary.html)
+    [i4Framework.base.points](package-summary)
     
 *   All Classes and InterfacesInterfacesClassesEnum Classes
     
@@ -23,22 +23,22 @@ package i4Framework.base
     
     Description
     
-    [ATexture](ATexture.html "class in i4Framework.base")
+    [ATexture](ATexture)
     
-    [Color](Color.html "class in i4Framework.base")
+    [Color](Color)
     
-    [Context](Context.html "interface in i4Framework.base")
+    [Context](Context)
     
-    [EventListener](EventListener.html "interface in i4Framework.base")<T extends [Event](events/Event.html "class in i4Framework.base.events")\>
+    [EventListener](EventListener)<T extends [Event](Event)\>
     
-    [Framework](Framework.html "class in i4Framework.base")
+    [Framework](Framework)
     
-    [FrameworkWindow](FrameworkWindow.html "interface in i4Framework.base")
+    [FrameworkWindow](FrameworkWindow)
     
-    [HorizontalAlign](HorizontalAlign.html "enum class in i4Framework.base")
+    [HorizontalAlign](HorizontalAlign)
     
-    [Orientation](Orientation.html "enum class in i4Framework.base")
+    [Orientation](Orientation)
     
-    [Unit](Unit.html "enum class in i4Framework.base")
+    [Unit](Unit)
     
-    [Vector2D](Vector2D.html "class in i4Framework.base")
+    [Vector2D](Vector2D)

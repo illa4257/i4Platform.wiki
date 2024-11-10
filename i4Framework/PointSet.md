@@ -1,11 +1,11 @@
-Package [i4Framework.base.points](package-summary.html)
+Package [i4Framework.base.points](package-summary)
 
 Class PointSet
 ==============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.points.Point](Point.html "class in i4Framework.base.points")
+[i4Framework.base.points.Point](Point)
 
 i4Framework.base.points.PointSet
 
@@ -15,7 +15,7 @@ All Implemented Interfaces:
 
 * * *
 
-public class PointSet extends [Point](Point.html "class in i4Framework.base.points")
+public class PointSet extends [Point](Point)
 
 *   Constructor Summary
     -------------------
@@ -28,7 +28,7 @@ public class PointSet extends [Point](Point.html "class in i4Framework.base.poin
     
     `[PointSet](#%3Cinit%3E())()`
     
-    `[PointSet](#%3Cinit%3E(i4Framework.base.points.Point))([Point](Point.html "class in i4Framework.base.points") point)`
+    `[PointSet](#%3Cinit%3E(i4Framework.base.points.Point))([Point](Point) point)`
     
 *   Method Summary
     --------------
@@ -45,7 +45,7 @@ public class PointSet extends [Point](Point.html "class in i4Framework.base.poin
     
     `[calc](#calc())()`
     
-    `[Point](Point.html "class in i4Framework.base.points")`
+    `[Point](Point)`
     
     `[get](#get())()`
     
@@ -59,15 +59,15 @@ public class PointSet extends [Point](Point.html "class in i4Framework.base.poin
     
     `void`
     
-    `[set](#set(i4Framework.base.points.Point))([Point](Point.html "class in i4Framework.base.points") newPoint)`
+    `[set](#set(i4Framework.base.points.Point))([Point](Point) newPoint)`
     
-    ### Methods inherited from class i4Framework.base.points.[Point](Point.html "class in i4Framework.base.points")
+    ### Methods inherited from class i4Framework.base.points.[Point](Point)
     
-    `[addLinkNumber](Point.html#addLinkNumber()), [calcFloat](Point.html#calcFloat()), [calcInt](Point.html#calcInt()), [decLinkNumber](Point.html#decLinkNumber()), [fireAll](Point.html#fireAll()), [getLinkNumber](Point.html#getLinkNumber()), [reset](Point.html#reset()), [silentReset](Point.html#silentReset()), [subscribe](Point.html#subscribe(java.lang.Runnable)), [unsubscribe](Point.html#unsubscribe(java.lang.Runnable))`
+    `[addLinkNumber](Point#addLinkNumber()), [calcFloat](Point#calcFloat()), [calcInt](Point#calcInt()), [decLinkNumber](Point#decLinkNumber()), [fireAll](Point#fireAll()), [getLinkNumber](Point#getLinkNumber()), [reset](Point#reset()), [silentReset](Point#silentReset()), [subscribe](Point#subscribe(java.lang.Runnable)), [unsubscribe](Point#unsubscribe(java.lang.Runnable))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
     ### Methods inherited from interface i4Utils.IDestructor
     
@@ -83,7 +83,7 @@ public class PointSet extends [Point](Point.html "class in i4Framework.base.poin
         
     *   ### PointSet
         
-        public PointSet([Point](Point.html "class in i4Framework.base.points") point)
+        public PointSet([Point](Point) point)
         
     
 *   Method Details
@@ -95,15 +95,15 @@ public class PointSet extends [Point](Point.html "class in i4Framework.base.poin
         
         Specified by:
         
-        `[calc](Point.html#calc())` in class `[Point](Point.html "class in i4Framework.base.points")`
+        `[calc](Point#calc())` in class `[Point](Point)`
         
     *   ### get
         
-        public [Point](Point.html "class in i4Framework.base.points") get()
+        public [Point](Point) get()
         
     *   ### set
         
-        public void set([Point](Point.html "class in i4Framework.base.points") newPoint)
+        public void set([Point](Point) newPoint)
         
     *   ### onConstruct
         

@@ -1,15 +1,15 @@
-Package [i4Framework.base](package-summary.html)
+Package [i4Framework.base](package-summary)
 
 Class Color
 ===========
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 i4Framework.base.Color
 
 * * *
 
-public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
 *   Field Summary
     -------------
@@ -26,7 +26,7 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     `[alpha](#alpha)`
     
-    `static final [Color](Color.html "class in i4Framework.base")`
+    `static final [Color](Color)`
     
     `[BLACK](#BLACK)`
     
@@ -42,7 +42,7 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     `[red](#red)`
     
-    `static final [Color](Color.html "class in i4Framework.base")`
+    `static final [Color](Color)`
     
     `[WHITE](#WHITE)`
     
@@ -63,7 +63,7 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     `[Color](#%3Cinit%3E(int,int,int,int))(int red, int green, int blue, int alpha)`
     
-    `[Color](#%3Cinit%3E(java.awt.Color))([Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html "class or interface in java.awt") color)`
+    `[Color](#%3Cinit%3E(java.awt.Color))([Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html) color)`
     
 *   Method Summary
     --------------
@@ -76,25 +76,25 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     Description
     
-    `static [Color](Color.html "class in i4Framework.base")`
+    `static [Color](Color)`
     
     `[repeat3](#repeat3(float))(float value)`
     
-    `static [Color](Color.html "class in i4Framework.base")`
+    `static [Color](Color)`
     
     `[repeat3](#repeat3(int))(int value)`
     
-    `[Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html "class or interface in java.awt")`
+    `[Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html)`
     
     `[toAwtColor](#toAwtColor())()`
     
-    `[Color](Color.html "class in i4Framework.base")`
+    `[Color](Color)`
     
     `[withAlpha](#withAlpha(float))(float newAlpha)`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
 
 *   Field Details
@@ -102,11 +102,11 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     *   ### WHITE
         
-        public static final [Color](Color.html "class in i4Framework.base") WHITE
+        public static final [Color](Color) WHITE
         
     *   ### BLACK
         
-        public static final [Color](Color.html "class in i4Framework.base") BLACK
+        public static final [Color](Color) BLACK
         
     *   ### red
         
@@ -146,7 +146,7 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
         
     *   ### Color
         
-        public Color([Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html "class or interface in java.awt") color)
+        public Color([Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html) color)
         
     
 *   Method Details
@@ -154,16 +154,16 @@ public class Color extends [Object](https://docs.oracle.com/en/java/javase/17/do
     
     *   ### repeat3
         
-        public static [Color](Color.html "class in i4Framework.base") repeat3(float value)
+        public static [Color](Color) repeat3(float value)
         
     *   ### repeat3
         
-        public static [Color](Color.html "class in i4Framework.base") repeat3(int value)
+        public static [Color](Color) repeat3(int value)
         
     *   ### withAlpha
         
-        public [Color](Color.html "class in i4Framework.base") withAlpha(float newAlpha)
+        public [Color](Color) withAlpha(float newAlpha)
         
     *   ### toAwtColor
         
-        public [Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html "class or interface in java.awt") toAwtColor()
+        public [Color](https://docs.oracle.com/en/java/javase/17/docs/api/java.desktop/java/awt/Color.html) toAwtColor()

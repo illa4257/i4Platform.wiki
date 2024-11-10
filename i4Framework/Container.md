@@ -1,32 +1,32 @@
-Package [i4Framework.base.components](package-summary.html)
+Package [i4Framework.base.components](package-summary)
 
 Class Container
 ===============
 
-[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+[java.lang.Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
 
-[i4Framework.base.components.Component](Component.html "class in i4Framework.base.components")
+[i4Framework.base.components.Component](Component)
 
 i4Framework.base.components.Container
 
 All Implemented Interfaces:
 
-`i4Utils.IDestructor`, `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")>`
+`i4Utils.IDestructor`, `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)>`
 
 Direct Known Subclasses:
 
-`[Panel](Panel.html "class in i4Framework.base.components")`, `[ScrollPane](ScrollPane.html "class in i4Framework.base.components")`, `[Window](Window.html "class in i4Framework.base.components")`
+`[Panel](Panel)`, `[ScrollPane](ScrollPane)`, `[Window](Window)`
 
 * * *
 
-public class Container extends [Component](Component.html "class in i4Framework.base.components") implements [Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")\>
+public class Container extends [Component](Component) implements [Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)\>
 
 *   Field Summary
     -------------
     
-    ### Fields inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Fields inherited from class i4Framework.base.components.[Component](Component)
     
-    `[endX](Component.html#endX), [endY](Component.html#endY), [height](Component.html#height), [startX](Component.html#startX), [startY](Component.html#startY), [width](Component.html#width)`
+    `[endX](Component#endX), [endY](Component#endY), [height](Component#height), [startX](Component#startX), [startY](Component#startY), [width](Component#width)`
     
 *   Constructor Summary
     -------------------
@@ -52,7 +52,7 @@ public class Container extends [Component](Component.html "class in i4Framework.
     
     `boolean`
     
-    `[add](#add(i4Framework.base.components.Component))([Component](Component.html "class in i4Framework.base.components") component)`
+    `[add](#add(i4Framework.base.components.Component))([Component](Component) component)`
     
     `void`
     
@@ -60,39 +60,39 @@ public class Container extends [Component](Component.html "class in i4Framework.
     
     `boolean`
     
-    `[contains](#contains(i4Framework.base.components.Component))([Component](Component.html "class in i4Framework.base.components") component)`
+    `[contains](#contains(i4Framework.base.components.Component))([Component](Component) component)`
     
     `void`
     
-    `[forEach](#forEach(java.util.function.Consumer))([Consumer](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Consumer.html "class or interface in java.util.function")<? super [Component](Component.html "class in i4Framework.base.components")> consumer)`
+    `[forEach](#forEach(java.util.function.Consumer))([Consumer](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Consumer.html)<? super [Component](Component)> consumer)`
     
     `void`
     
     `[invokeAll](#invokeAll())()`
     
-    `[Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html "class or interface in java.util")<[Component](Component.html "class in i4Framework.base.components")>`
+    `[Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html)<[Component](Component)>`
     
     `[iterator](#iterator())()`
     
     `final void`
     
-    `[paintComponents](#paintComponents(i4Framework.base.Context))([Context](../Context.html "interface in i4Framework.base") ctx)`
+    `[paintComponents](#paintComponents(i4Framework.base.Context))([Context](Context) ctx)`
     
     `boolean`
     
-    `[remove](#remove(i4Framework.base.components.Component))([Component](Component.html "class in i4Framework.base.components") component)`
+    `[remove](#remove(i4Framework.base.components.Component))([Component](Component) component)`
     
-    `[Spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Spliterator.html "class or interface in java.util")<[Component](Component.html "class in i4Framework.base.components")>`
+    `[Spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Spliterator.html)<[Component](Component)>`
     
     `[spliterator](#spliterator())()`
     
-    ### Methods inherited from class i4Framework.base.components.[Component](Component.html "class in i4Framework.base.components")
+    ### Methods inherited from class i4Framework.base.components.[Component](Component)
     
-    `[addDirectEventListener](Component.html#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component.html#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component.html#addLinkNumber()), [decLinkNumber](Component.html#decLinkNumber()), [fire](Component.html#fire(i4Framework.base.events.Event)), [fireLater](Component.html#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component.html#getLinkNumber()), [getLocker](Component.html#getLocker()), [invokeAndWait](Component.html#invokeAndWait(java.lang.Runnable)), [invokeLater](Component.html#invokeLater(java.lang.Runnable)), [isVisible](Component.html#isVisible()), [onConstruct](Component.html#onConstruct()), [onDestruct](Component.html#onDestruct()), [paint](Component.html#paint(i4Framework.base.Context)), [removeDirectEventListener](Component.html#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component.html#removeEventListener(i4Framework.base.EventListener)), [repaint](Component.html#repaint()), [setEndX](Component.html#setEndX(i4Framework.base.points.Point)), [setEndY](Component.html#setEndY(i4Framework.base.points.Point)), [setHeight](Component.html#setHeight(float)), [setLocation](Component.html#setLocation(float,float)), [setSize](Component.html#setSize(float,float)), [setStartX](Component.html#setStartX(i4Framework.base.points.Point)), [setStartY](Component.html#setStartY(i4Framework.base.points.Point)), [setVisible](Component.html#setVisible(boolean)), [setWidth](Component.html#setWidth(float)), [setX](Component.html#setX(float)), [setY](Component.html#setY(float))`
+    `[addDirectEventListener](Component#addDirectEventListener(java.lang.Class,i4Framework.base.EventListener)), [addEventListener](Component#addEventListener(java.lang.Class,i4Framework.base.EventListener)), [addLinkNumber](Component#addLinkNumber()), [decLinkNumber](Component#decLinkNumber()), [fire](Component#fire(i4Framework.base.events.Event)), [fireLater](Component#fireLater(i4Framework.base.events.Event)), [getLinkNumber](Component#getLinkNumber()), [getLocker](Component#getLocker()), [invokeAndWait](Component#invokeAndWait(java.lang.Runnable)), [invokeLater](Component#invokeLater(java.lang.Runnable)), [isVisible](Component#isVisible()), [onConstruct](Component#onConstruct()), [onDestruct](Component#onDestruct()), [paint](Component#paint(i4Framework.base.Context)), [removeDirectEventListener](Component#removeDirectEventListener(i4Framework.base.EventListener)), [removeEventListener](Component#removeEventListener(i4Framework.base.EventListener)), [repaint](Component#repaint()), [setEndX](Component#setEndX(i4Framework.base.points.Point)), [setEndY](Component#setEndY(i4Framework.base.points.Point)), [setHeight](Component#setHeight(float)), [setLocation](Component#setLocation(float,float)), [setSize](Component#setSize(float,float)), [setStartX](Component#setStartX(i4Framework.base.points.Point)), [setStartY](Component#setStartY(i4Framework.base.points.Point)), [setVisible](Component#setVisible(boolean)), [setWidth](Component#setWidth(float)), [setX](Component#setX(float)), [setY](Component#setY(float))`
     
-    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html "class or interface in java.lang")
+    ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
-    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone() "class or interface in java.lang"), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object) "class or interface in java.lang"), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize() "class or interface in java.lang"), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass() "class or interface in java.lang"), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode() "class or interface in java.lang"), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify() "class or interface in java.lang"), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll() "class or interface in java.lang"), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait() "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long) "class or interface in java.lang"), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int) "class or interface in java.lang")`
+    `[clone](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()), [equals](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)), [finalize](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()), [getClass](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()), [hashCode](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()), [notify](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()), [notifyAll](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()), [toString](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)), [wait](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int))`
     
     ### Methods inherited from interface i4Utils.IDestructor
     
@@ -112,7 +112,7 @@ public class Container extends [Component](Component.html "class in i4Framework.
     
     *   ### contains
         
-        public boolean contains([Component](Component.html "class in i4Framework.base.components") component)
+        public boolean contains([Component](Component) component)
         
     *   ### clear
         
@@ -120,11 +120,11 @@ public class Container extends [Component](Component.html "class in i4Framework.
         
     *   ### add
         
-        public boolean add([Component](Component.html "class in i4Framework.base.components") component)
+        public boolean add([Component](Component) component)
         
     *   ### remove
         
-        public boolean remove([Component](Component.html "class in i4Framework.base.components") component)
+        public boolean remove([Component](Component) component)
         
     *   ### invokeAll
         
@@ -132,32 +132,32 @@ public class Container extends [Component](Component.html "class in i4Framework.
         
         Overrides:
         
-        `[invokeAll](Component.html#invokeAll())` in class `[Component](Component.html "class in i4Framework.base.components")`
+        `[invokeAll](Component#invokeAll())` in class `[Component](Component)`
         
     *   ### paintComponents
         
-        public final void paintComponents([Context](../Context.html "interface in i4Framework.base") ctx)
+        public final void paintComponents([Context](Context) ctx)
         
     *   ### iterator
         
-        public [Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html "class or interface in java.util")<[Component](Component.html "class in i4Framework.base.components")\> iterator()
+        public [Iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Iterator.html)<[Component](Component)\> iterator()
         
         Specified by:
         
-        `[iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#iterator() "class or interface in java.lang")` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")>`
+        `[iterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#iterator())` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)>`
         
     *   ### forEach
         
-        public void forEach([Consumer](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Consumer.html "class or interface in java.util.function")<? super [Component](Component.html "class in i4Framework.base.components")\> consumer)
+        public void forEach([Consumer](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Consumer.html)<? super [Component](Component)\> consumer)
         
         Specified by:
         
-        `[forEach](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#forEach(java.util.function.Consumer) "class or interface in java.lang")` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")>`
+        `[forEach](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#forEach(java.util.function.Consumer))` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)>`
         
     *   ### spliterator
         
-        public [Spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Spliterator.html "class or interface in java.util")<[Component](Component.html "class in i4Framework.base.components")\> spliterator()
+        public [Spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Spliterator.html)<[Component](Component)\> spliterator()
         
         Specified by:
         
-        `[spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#spliterator() "class or interface in java.lang")` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html "class or interface in java.lang")<[Component](Component.html "class in i4Framework.base.components")>`
+        `[spliterator](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html#spliterator())` in interface `[Iterable](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Iterable.html)<[Component](Component)>`

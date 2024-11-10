@@ -1,4 +1,4 @@
-Package [i4Framework.base](package-summary.html)
+Package [i4Framework.base](package-summary)
 
 Interface FrameworkWindow
 =========================
@@ -22,11 +22,11 @@ public interface FrameworkWindow
     
     `[dispose](#dispose())()`
     
-    `[Framework](Framework.html "class in i4Framework.base")`
+    `[Framework](Framework)`
     
     `[getFramework](#getFramework())()`
     
-    `[Window](components/Window.html "class in i4Framework.base.components")`
+    `[Window](Window)`
     
     `[getWindow](#getWindow())()`
     
@@ -36,11 +36,11 @@ public interface FrameworkWindow
     
     *   ### getFramework
         
-        [Framework](Framework.html "class in i4Framework.base") getFramework()
+        [Framework](Framework) getFramework()
         
     *   ### getWindow
         
-        [Window](components/Window.html "class in i4Framework.base.components") getWindow()
+        [Window](Window) getWindow()
         
     *   ### dispose
         
