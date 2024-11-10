@@ -49,7 +49,7 @@ public static class FastList.EmptyState<E> extends [FastList.State](FastList.Sta
     
     ### Methods inherited from class i4Utils.[FastList.State](FastList.State)
     
-    `[get](FastList.State#get(int)), [isEmpty](FastList.State#isEmpty()), [iterator](FastList.State#iterator()), [size](FastList.State#size()), [toArray](FastList.State#toArray())`
+    `[get](FastList.State#get), [isEmpty](FastList.State#isEmpty), [iterator](FastList.State#iterator), [size](FastList.State#size), [toArray](FastList.State#toArray)`
     
     ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
@@ -77,4 +77,4 @@ public static class FastList.EmptyState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[optimize](FastList.State#optimize())` in class `[FastList.State](FastList.State)<[E](FastList.EmptyState)>`
+        `[optimize](FastList.State#optimize)` in class `[FastList.State](FastList.State)<[E](FastList.EmptyState)>`

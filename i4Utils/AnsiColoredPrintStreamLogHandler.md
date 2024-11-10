@@ -160,11 +160,11 @@ public class AnsiColoredPrintStreamLogHandler extends [PrintStreamLogHandler](Pr
         
         Specified by:
         
-        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String))` in interface `[LogHandler](LogHandler)`
+        `[log](LogHandler#log)` in interface `[LogHandler](LogHandler)`
         
         Overrides:
         
-        `[log](PrintStreamLogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String))` in class `[PrintStreamLogHandler](PrintStreamLogHandler)`
+        `[log](PrintStreamLogHandler#log)` in class `[PrintStreamLogHandler](PrintStreamLogHandler)`
         
     *   ### log
         
@@ -172,8 +172,8 @@ public class AnsiColoredPrintStreamLogHandler extends [PrintStreamLogHandler](Pr
         
         Specified by:
         
-        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))` in interface `[LogHandler](LogHandler)`
+        `[log](LogHandler#log)` in interface `[LogHandler](LogHandler)`
         
         Overrides:
         
-        `[log](PrintStreamLogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))` in class `[PrintStreamLogHandler](PrintStreamLogHandler)`
+        `[log](PrintStreamLogHandler#log)` in class `[PrintStreamLogHandler](PrintStreamLogHandler)`

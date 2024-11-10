@@ -87,7 +87,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
         Specified by:
         
-        `[getCurrentTheme](IThemeDetector#getCurrentTheme())` in interface `[IThemeDetector](IThemeDetector)`
+        `[getCurrentTheme](IThemeDetector#getCurrentTheme)` in interface `[IThemeDetector](IThemeDetector)`
         
     *   ### canListen
         
@@ -97,7 +97,7 @@ I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
         Specified by:
         
-        `[canListen](IThemeDetector#canListen())` in interface `[IThemeDetector](IThemeDetector)`
+        `[canListen](IThemeDetector#canListen)` in interface `[IThemeDetector](IThemeDetector)`
         
     *   ### stop
         
@@ -107,4 +107,4 @@ I'll move [`i4Utils.themeDetectors`](package-summary) to `i4Framework`.
         
         Specified by:
         
-        `[stop](IThemeDetector#stop())` in interface `[IThemeDetector](IThemeDetector)`
+        `[stop](IThemeDetector#stop)` in interface `[IThemeDetector](IThemeDetector)`

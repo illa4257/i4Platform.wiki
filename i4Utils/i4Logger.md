@@ -176,7 +176,7 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
         
         Specified by:
         
-        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String))` in interface `[LogHandler](LogHandler)`
+        `[log](LogHandler#log)` in interface `[LogHandler](LogHandler)`
         
     *   ### log
         
@@ -184,7 +184,7 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
         
         Specified by:
         
-        `[log](LogHandler#log(i4Utils.logger.Level,java.lang.String,java.lang.String,java.lang.StackTraceElement%5B%5D))` in interface `[LogHandler](LogHandler)`
+        `[log](LogHandler#log)` in interface `[LogHandler](LogHandler)`
         
     *   ### log
         

@@ -84,7 +84,7 @@ public static class FastList.RemoveByIndexState<E> extends [FastList.State](Fast
     
     ### Methods inherited from class i4Utils.[FastList.State](FastList.State)
     
-    `[optimize](FastList.State#optimize()), [toArray](FastList.State#toArray())`
+    `[optimize](FastList.State#optimize), [toArray](FastList.State#toArray)`
     
     ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
@@ -128,7 +128,7 @@ public static class FastList.RemoveByIndexState<E> extends [FastList.State](Fast
         
         Overrides:
         
-        `[isEmpty](FastList.State#isEmpty())` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
+        `[isEmpty](FastList.State#isEmpty)` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
         
     *   ### size
         
@@ -136,7 +136,7 @@ public static class FastList.RemoveByIndexState<E> extends [FastList.State](Fast
         
         Overrides:
         
-        `[size](FastList.State#size())` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
+        `[size](FastList.State#size)` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
         
     *   ### get
         
@@ -144,7 +144,7 @@ public static class FastList.RemoveByIndexState<E> extends [FastList.State](Fast
         
         Overrides:
         
-        `[get](FastList.State#get(int))` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
+        `[get](FastList.State#get)` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
         
     *   ### iterator
         
@@ -156,4 +156,4 @@ public static class FastList.RemoveByIndexState<E> extends [FastList.State](Fast
         
         Overrides:
         
-        `[iterator](FastList.State#iterator())` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`
+        `[iterator](FastList.State#iterator)` in class `[FastList.State](FastList.State)<[E](FastList.RemoveByIndexState)>`

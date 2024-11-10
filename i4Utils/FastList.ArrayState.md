@@ -82,7 +82,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
     
     ### Methods inherited from class i4Utils.[FastList.State](FastList.State)
     
-    `[toArray](FastList.State#toArray())`
+    `[toArray](FastList.State#toArray)`
     
     ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
@@ -122,7 +122,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[isEmpty](FastList.State#isEmpty())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
+        `[isEmpty](FastList.State#isEmpty)` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### size
         
@@ -130,7 +130,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[size](FastList.State#size())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
+        `[size](FastList.State#size)` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### get
         
@@ -138,7 +138,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[get](FastList.State#get(int))` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
+        `[get](FastList.State#get)` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### iterator
         
@@ -150,7 +150,7 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[iterator](FastList.State#iterator())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
+        `[iterator](FastList.State#iterator)` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
         
     *   ### optimize
         
@@ -158,4 +158,4 @@ public static class FastList.ArrayState<E> extends [FastList.State](FastList.Sta
         
         Overrides:
         
-        `[optimize](FastList.State#optimize())` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`
+        `[optimize](FastList.State#optimize)` in class `[FastList.State](FastList.State)<[E](FastList.ArrayState)>`

@@ -84,7 +84,7 @@ public class PointAttach extends [Point](Point)
     
     ### Methods inherited from class i4Framework.base.points.[Point](Point)
     
-    `[addLinkNumber](Point#addLinkNumber()), [calcFloat](Point#calcFloat()), [calcInt](Point#calcInt()), [decLinkNumber](Point#decLinkNumber()), [fireAll](Point#fireAll()), [getLinkNumber](Point#getLinkNumber()), [silentReset](Point#silentReset()), [subscribe](Point#subscribe(java.lang.Runnable)), [unsubscribe](Point#unsubscribe(java.lang.Runnable))`
+    `[addLinkNumber](Point#addLinkNumber), [calcFloat](Point#calcFloat), [calcInt](Point#calcInt), [decLinkNumber](Point#decLinkNumber), [fireAll](Point#fireAll), [getLinkNumber](Point#getLinkNumber), [silentReset](Point#silentReset), [subscribe](Point#subscribe), [unsubscribe](Point#unsubscribe)`
     
     ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     
@@ -132,7 +132,7 @@ public class PointAttach extends [Point](Point)
         
         Overrides:
         
-        `[reset](Point#reset())` in class `[Point](Point)`
+        `[reset](Point#reset)` in class `[Point](Point)`
         
     *   ### calc
         
@@ -140,7 +140,7 @@ public class PointAttach extends [Point](Point)
         
         Specified by:
         
-        `[calc](Point#calc())` in class `[Point](Point)`
+        `[calc](Point#calc)` in class `[Point](Point)`
         
     *   ### onConstruct
         

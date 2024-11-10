@@ -74,7 +74,7 @@ public class WebSocket extends [WebStream](WebStream)
     
     ### Methods inherited from class i4Utils.web.[WebStream](WebStream)
     
-    `[close](WebStream#close()), [flush](WebStream#flush()), [readChar](WebStream#readChar()), [readStr](WebStream#readStr(char,int)), [readStrLn](WebStream#readStrLn(char,int)), [readStrLn](WebStream#readStrLn(int)), [skipSpaces](WebStream#skipSpaces(int)), [write](WebStream#write(byte%5B%5D)), [write](WebStream#write(char%5B%5D)), [write](WebStream#write(java.lang.String))`
+    `[close](WebStream#close), [flush](WebStream#flush), [readChar](WebStream#readChar), [readStr](WebStream#readStr), [readStrLn](WebStream#readStrLn), [readStrLn](WebStream#readStrLn), [skipSpaces](WebStream#skipSpaces), [write](WebStream#write), [write](WebStream#write), [write](WebStream#write)`
     
     ### Methods inherited from class java.lang.[Object](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html)
     

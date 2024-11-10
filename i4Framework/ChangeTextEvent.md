@@ -94,4 +94,4 @@ public class ChangeTextEvent extends [SingleEvent](SingleEvent)
         
         Specified by:
         
-        `[combine](SingleEvent#combine(i4Framework.base.events.SingleEvent))` in class `[SingleEvent](SingleEvent)`
+        `[combine](SingleEvent#combine)` in class `[SingleEvent](SingleEvent)`

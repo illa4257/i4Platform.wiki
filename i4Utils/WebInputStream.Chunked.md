@@ -70,7 +70,7 @@ public static class WebInputStream.Chunked extends [WebInputStream](WebInputStre
     
     ### Methods inherited from class i4Utils.web.[WebInputStream](WebInputStream)
     
-    `[close](WebInputStream#close())`
+    `[close](WebInputStream#close)`
     
     ### Methods inherited from class java.io.[InputStream](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/InputStream.html)
     
@@ -98,7 +98,7 @@ public static class WebInputStream.Chunked extends [WebInputStream](WebInputStre
         
         Overrides:
         
-        `[read](WebInputStream#read())` in class `[WebInputStream](WebInputStream)`
+        `[read](WebInputStream#read)` in class `[WebInputStream](WebInputStream)`
         
         Throws:
         
@@ -110,7 +110,7 @@ public static class WebInputStream.Chunked extends [WebInputStream](WebInputStre
         
         Overrides:
         
-        `[read](WebInputStream#read(byte%5B%5D,int,int))` in class `[WebInputStream](WebInputStream)`
+        `[read](WebInputStream#read)` in class `[WebInputStream](WebInputStream)`
         
         Throws:
         
