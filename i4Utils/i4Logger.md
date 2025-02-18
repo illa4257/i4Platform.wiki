@@ -213,11 +213,9 @@ public class i4Logger extends [Object](https://docs.oracle.com/en/java/javase/17
 # Example
 
 ```java
-import i4Utils.logger.AnsiColoredPrintStreamLogHandler;
-import i4Utils.logger.Level;
-import i4Utils.logger.i4Logger;
-
-import java.io.PrintStream;
+import illa4257.i4Utils.logger.AnsiColoredPrintStreamLogHandler;
+import illa4257.i4Utils.logger.Level;
+import illa4257.i4Utils.logger.i4Logger;
 
 public class Main {
     public static final i4Logger logger = new i4Logger("MyApp");
@@ -229,9 +227,10 @@ public class Main {
         logger.registerHandler(new AnsiColoredPrintStreamLogHandler(System.out, Level.WARN, System.out));
         logger.registerHandler(new AnsiColoredPrintStreamLogHandler(System.out, Level.ERROR, System.out));
 
-        System.setOut(new PrintStream(logger.newOutputStream(Level.INFO)));
-        System.setErr(new PrintStream(logger.newOutputStream(Level.ERROR)));
-        
+        System.setOut(logger.newPrintStream(Level.INFO));
+        System.setErr(logger.newPrintStream(Level.ERROR));
+        Thread.setDefaultUncaughtExceptionHandler((t, e) -> logger.log(e));
+
         logger.log(Level.INFO, "Hello, world!");
     }
 }
