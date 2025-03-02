@@ -1,7 +1,5 @@
 # Enum `Level`
 
----
-
 ## CONSTANTS
 ### ERROR
 ### INFO
