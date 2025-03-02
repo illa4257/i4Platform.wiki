@@ -4,15 +4,15 @@
 ### Arch `JVM`
 ### Arch `REAL`
 ## Properties
-### String `vendor`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
 Original data
 
 
-### String `arch`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
 Original data
 
 
-### String `osName`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
 Original data
 
 
