@@ -4,71 +4,71 @@
 ### Arch `JVM`
 ### Arch `REAL`
 ## Properties
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
 Original data
 
 
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
 Original data
 
 
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
 Original data
 
 
-### boolean `IS_X86_64`
+### final boolean `IS_X86_64`
 Architecture
 
 
-### boolean `IS_X86_32`
+### final boolean `IS_X86_32`
 Architecture
 
 
-### boolean `IS_ARM64`
+### final boolean `IS_ARM64`
 Architecture
 
 
-### boolean `IS_ARM32`
+### final boolean `IS_ARM32`
 Architecture
 
 
-### boolean `IS_ARM`
+### final boolean `IS_ARM`
 Architecture
 
 
-### boolean `IS_X86`
+### final boolean `IS_X86`
 Architecture
 
 
-### boolean `IS_64BIT`
+### final boolean `IS_64BIT`
 CPU bits
 
 
-### boolean `IS_32BIT`
+### final boolean `IS_32BIT`
 CPU bits
 
 
-### boolean `IS_WINDOWS`
+### final boolean `IS_WINDOWS`
 Operating System
 
 
-### boolean `IS_LINUX`
+### final boolean `IS_LINUX`
 Operating System
 
 
-### boolean `IS_MACOS`
+### final boolean `IS_MACOS`
 Operating System
 
 
-### boolean `IS_ANDROID`
+### final boolean `IS_ANDROID`
 Operating System
 
 
-### boolean `IS_MOBILE`
+### final boolean `IS_MOBILE`
 Platform
 
 
-### boolean `IS_DESKTOP`
+### final boolean `IS_DESKTOP`
 Platform
 
 

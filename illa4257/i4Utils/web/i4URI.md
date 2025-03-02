@@ -1,11 +1,11 @@
 # Class `i4URI`
 
 ## Properties
-### int `port`
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `path`
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `scheme`
-### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `domain`
-### char[][] `userInfo`
+### final int `port`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `path`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `scheme`
+### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `domain`
+### final char[][] `userInfo`
 ## Constructors
 ### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) scheme, char[][] userInfo, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) path)
 ### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) scheme, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) path)
