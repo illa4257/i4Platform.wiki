@@ -1,0 +1,19 @@
+# Class `i4URI`
+
+## Properties
+### int `port`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `path`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `scheme`
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `domain`
+### char[][] `userInfo`
+## Constructors
+### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) scheme, char[][] userInfo, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) path)
+### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) scheme, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) domain, int port, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) path)
+### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) scheme, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) domain, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) path)
+### i4URI(URI uri)
+### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) defaultScheme)
+### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri)
+## Methods
+### boolean equals(Object o)
+### int hashCode()
+### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) toString()
