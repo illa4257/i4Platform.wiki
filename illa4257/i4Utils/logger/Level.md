@@ -1,7 +1,7 @@
 # Enum `Level`
 
-## CONSTANTS
-### ERROR
-### INFO
-### DEBUG
-### WARN
+## Constants
+### `ERROR`
+### `INFO`
+### `DEBUG`
+### `WARN`
