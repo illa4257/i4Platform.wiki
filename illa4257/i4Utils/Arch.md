@@ -8,68 +8,85 @@
 Original data
 
 
+
 ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
 Original data
+
 
 
 ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
 Original data
 
 
+
 ### final boolean `IS_X86_64`
 Architecture
+
 
 
 ### final boolean `IS_X86_32`
 Architecture
 
 
+
 ### final boolean `IS_ARM64`
 Architecture
+
 
 
 ### final boolean `IS_ARM32`
 Architecture
 
 
+
 ### final boolean `IS_ARM`
 Architecture
+
 
 
 ### final boolean `IS_X86`
 Architecture
 
 
+
 ### final boolean `IS_64BIT`
 CPU bits
+
 
 
 ### final boolean `IS_32BIT`
 CPU bits
 
 
+
 ### final boolean `IS_WINDOWS`
 Operating System
+
 
 
 ### final boolean `IS_LINUX`
 Operating System
 
 
+
 ### final boolean `IS_MACOS`
 Operating System
+
 
 
 ### final boolean `IS_ANDROID`
 Operating System
 
 
+
 ### final boolean `IS_MOBILE`
 Platform
 
 
+
 ### final boolean `IS_DESKTOP`
 Platform
+
 
 
 ## Constructors
