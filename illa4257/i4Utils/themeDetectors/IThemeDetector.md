@@ -1,3 +1,4 @@
+package illa4257.i4Utils.themeDetectors
 # Interface `IThemeDetector`
 
 
@@ -11,6 +12,6 @@ I'll move {@link illa4257.i4Utils.themeDetectors} to {@link illa4257.i4Framework
 
 
 ## Methods
-### boolean canListen()
-### OS.Theme getCurrentTheme()
-### void stop()
+- ### boolean canListen()
+- ### OS.Theme getCurrentTheme()
+- ### void stop()

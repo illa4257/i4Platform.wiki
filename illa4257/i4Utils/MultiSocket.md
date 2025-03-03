@@ -1,12 +1,13 @@
+package illa4257.i4Utils
 # Class `MultiSocket`
 
 ## Properties
-### final Socket `socket`
+- ### final Socket `socket`
 ## Constructors
-### MultiSocket(Socket socket)
+- ### MultiSocket(Socket socket)
 ## Methods
-### void setBufferSizeMode(boolean auto)
-### void setBufferSize(int len)
-### InputStream getInputStream()
-### OutputStream getOutputStream()
-### void close()
+- ### void setBufferSizeMode(boolean auto)
+- ### void setBufferSize(int len)
+- ### InputStream getInputStream()
+- ### OutputStream getOutputStream()
+- ### void close()

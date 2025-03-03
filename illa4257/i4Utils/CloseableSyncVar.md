@@ -1,9 +1,10 @@
+package illa4257.i4Utils
 # Class `CloseableSyncVar`
 
 ## Properties
-### final AtomicBoolean `preventClosing`
+- ### final AtomicBoolean `preventClosing`
 ## Constructors
-### CloseableSyncVar()
-### CloseableSyncVar(T value)
+- ### CloseableSyncVar()
+- ### CloseableSyncVar(T value)
 ## Methods
-### void close()
+- ### void close()

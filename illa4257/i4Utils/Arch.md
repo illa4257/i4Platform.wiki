@@ -1,93 +1,94 @@
+package illa4257.i4Utils
 # Class `Arch`
 
 ## Constants
-### Arch `JVM`
-### Arch `REAL`
+- ### [Arch](Arch.md) `JVM`
+- ### [Arch](Arch.md) `REAL`
 ## Properties
-### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
+- ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
 Original data
 
 
 
-### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
+- ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `arch`
 Original data
 
 
 
-### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
+- ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osName`
 Original data
 
 
 
-### final boolean `IS_X86_64`
+- ### final boolean `IS_X86_64`
 Architecture
 
 
 
-### final boolean `IS_X86_32`
+- ### final boolean `IS_X86_32`
 Architecture
 
 
 
-### final boolean `IS_ARM64`
+- ### final boolean `IS_ARM64`
 Architecture
 
 
 
-### final boolean `IS_ARM32`
+- ### final boolean `IS_ARM32`
 Architecture
 
 
 
-### final boolean `IS_ARM`
+- ### final boolean `IS_ARM`
 Architecture
 
 
 
-### final boolean `IS_X86`
+- ### final boolean `IS_X86`
 Architecture
 
 
 
-### final boolean `IS_64BIT`
+- ### final boolean `IS_64BIT`
 CPU bits
 
 
 
-### final boolean `IS_32BIT`
+- ### final boolean `IS_32BIT`
 CPU bits
 
 
 
-### final boolean `IS_WINDOWS`
+- ### final boolean `IS_WINDOWS`
 Operating System
 
 
 
-### final boolean `IS_LINUX`
+- ### final boolean `IS_LINUX`
 Operating System
 
 
 
-### final boolean `IS_MACOS`
+- ### final boolean `IS_MACOS`
 Operating System
 
 
 
-### final boolean `IS_ANDROID`
+- ### final boolean `IS_ANDROID`
 Operating System
 
 
 
-### final boolean `IS_MOBILE`
+- ### final boolean `IS_MOBILE`
 Platform
 
 
 
-### final boolean `IS_DESKTOP`
+- ### final boolean `IS_DESKTOP`
 Platform
 
 
 
 ## Constructors
-### Arch([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osName, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor)
+- ### Arch([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osName, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor)
