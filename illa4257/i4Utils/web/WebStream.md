@@ -4,7 +4,7 @@ package illa4257.i4Utils.web
 ## Properties
 - ### final Socket `socket`
 - ### final OutputStream `outputStream`
-- ### final [SyncVar](SyncVar.md) `charset`
+- ### final [SyncVar](SyncVar) `charset`
 ## Constructors
 - ### WebStream(Socket socket)
 ## Methods

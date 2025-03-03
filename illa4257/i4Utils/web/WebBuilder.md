@@ -5,7 +5,7 @@ package illa4257.i4Utils.web
 - ### List `METHODS`
 - ### List `PROTOCOLS`
 ## Properties
-- ### final [SyncVar](SyncVar.md) `sslSocketFactory`
+- ### final [SyncVar](SyncVar) `sslSocketFactory`
 - ### final AtomicInteger `connectionTimeout`
 - ### final AtomicInteger `timeout`
 - ### final AtomicInteger `maxRedirects`
@@ -15,8 +15,8 @@ package illa4257.i4Utils.web
 ## Constructors
 - ### WebBuilder()
 ## Methods
-- ### [WebSocket](WebSocket.md) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri)
-- ### [WebSocket](WebSocket.md) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI.md) uri)
-- ### [WebSocket](WebSocket.md) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI.md) uri, int maxRedirects)
-- ### [WebSocket](WebSocket.md) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI.md) uri, byte[] data)
-- ### [WebSocket](WebSocket.md) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI.md) uri, byte[] data, int maxRedirects)
+- ### [WebSocket](WebSocket) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri)
+- ### [WebSocket](WebSocket) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri)
+- ### [WebSocket](WebSocket) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, int maxRedirects)
+- ### [WebSocket](WebSocket) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, byte[] data)
+- ### [WebSocket](WebSocket) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, byte[] data, int maxRedirects)

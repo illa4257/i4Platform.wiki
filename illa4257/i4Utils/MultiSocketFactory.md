@@ -6,6 +6,6 @@ package illa4257.i4Utils
 - ### MultiSocketFactory(byte[] appId, int port)
 ## Methods
 - ### void host()
-- ### [MultiSocketServer](MultiSocketServer.md) reserve()
-- ### [MultiSocket](MultiSocket.md) connect()
+- ### [MultiSocketServer](MultiSocketServer) reserve()
+- ### [MultiSocket](MultiSocket) connect()
 - ### void close()

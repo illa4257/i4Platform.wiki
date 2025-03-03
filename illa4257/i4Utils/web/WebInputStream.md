@@ -2,8 +2,8 @@ package illa4257.i4Utils.web
 # Class `WebInputStream`
 
 ## Sub classes
-- ### [Chunked](WebInputStream\$Chunked.md)
-- ### [LongPolling](WebInputStream\$LongPolling.md)
+- ### [Chunked](WebInputStream\$Chunked)
+- ### [LongPolling](WebInputStream\$LongPolling)
 ## Constructors
 - ### WebInputStream(InputStream inputStream)
 ## Methods

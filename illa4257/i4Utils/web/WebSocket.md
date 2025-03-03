@@ -11,7 +11,7 @@ package illa4257.i4Utils.web
 - ### final Map `headers`
 ## Constructors
 - ### WebSocket(Socket socket, boolean isServer)
-- ### WebSocket([WebStream](WebStream.md) stream, boolean isServer)
+- ### WebSocket([WebStream](WebStream) stream, boolean isServer)
 ## Methods
 - ### void readData()
-- ### [WebInputStream](WebInputStream.md) getInputStream()
+- ### [WebInputStream](WebInputStream) getInputStream()

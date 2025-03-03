@@ -2,8 +2,8 @@ package illa4257.i4Utils
 # Class `Arch`
 
 ## Constants
-- ### [Arch](Arch.md) `JVM`
-- ### [Arch](Arch.md) `REAL`
+- ### [Arch](Arch) `JVM`
+- ### [Arch](Arch) `REAL`
 ## Properties
 - ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
 Original data

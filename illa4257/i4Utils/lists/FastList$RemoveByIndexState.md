@@ -2,7 +2,7 @@ package illa4257.i4Utils.lists
 # Class `RemoveByIndexState`
 
 ## Properties
-- ### final [State](FastList\$State.md) `parent`
+- ### final [State](FastList\$State) `parent`
 - ### final int `size`
 - ### final int `index`
 ## Constructors

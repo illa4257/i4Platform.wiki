@@ -8,5 +8,5 @@ package illa4257.i4Utils.lists
 - ### int size()
 - ### E get(int index)
 - ### Iterator iterator()
-- ### [State](FastList\$State.md) optimize()
+- ### [State](FastList\$State) optimize()
 - ### E[] toArray()

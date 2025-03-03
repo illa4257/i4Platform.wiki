@@ -4,4 +4,4 @@ package illa4257.i4Utils.lists
 ## Constructors
 - ### EmptyState(Class<E> type)
 ## Methods
-- ### [State](FastList\$State.md) optimize()
+- ### [State](FastList\$State) optimize()

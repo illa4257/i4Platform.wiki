@@ -31,29 +31,29 @@ public class Main {
 
 ## Constants
 - ### DateTimeFormatter `TIME_FORMATTER`
-- ### [i4Logger](i4Logger.md) `INSTANCE`
+- ### [i4Logger](i4Logger) `INSTANCE`
 ## Properties
 - ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `name`
 ## Constructors
 - ### i4Logger()
 - ### i4Logger([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) name)
 ## Static Methods
-- ### boolean setParent([i4Logger](i4Logger.md) newParent)
-- ### [i4Logger](i4Logger.md) getParent()
+- ### boolean setParent([i4Logger](i4Logger) newParent)
+- ### [i4Logger](i4Logger) getParent()
 ## Methods
-- ### OutputStream newOutputStream([Level](Level.md) level)
-- ### PrintStream newPrintStream([Level](Level.md) level)
-- ### boolean registerHandler([LogHandler](LogHandler.md) handler)
-- ### boolean unregisterHandler([LogHandler](LogHandler.md) handler)
-- ### [i4Logger](i4Logger.md) sub([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) name)
-- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) name)
-- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix([Level](Level.md) level)
-- ### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message)
-- ### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message, StackTraceElement[] stackTraceElements)
-- ### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message)
-- ### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message, StackTraceElement[] stackTraceElements)
-- ### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [Throwable](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) throwable)
-- ### void log([Level](Level.md) level, [Throwable](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) throwable)
+- ### OutputStream newOutputStream([Level](Level) level)
+- ### PrintStream newPrintStream([Level](Level) level)
+- ### boolean registerHandler([LogHandler](LogHandler) handler)
+- ### boolean unregisterHandler([LogHandler](LogHandler) handler)
+- ### [i4Logger](i4Logger) sub([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) name)
+- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) name)
+- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix([Level](Level) level)
+- ### void log([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message)
+- ### void log([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message, StackTraceElement[] stackTraceElements)
+- ### void log([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message)
+- ### void log([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message, StackTraceElement[] stackTraceElements)
+- ### void log([Level](Level) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [Throwable](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) throwable)
+- ### void log([Level](Level) level, [Throwable](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) throwable)
 - ### void log([Throwable](https://docs.oracle.com/javase/8/docs/api/java/lang/Throwable.html) throwable)
-- ### void log([Level](Level.md) level, Object... objects)
-- ### void log([Level](Level.md) level, [Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html) object)
+- ### void log([Level](Level) level, Object... objects)
+- ### void log([Level](Level) level, [Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html) object)
