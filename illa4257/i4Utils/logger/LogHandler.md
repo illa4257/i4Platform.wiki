@@ -1,0 +1,5 @@
+# Interface `LogHandler`
+
+## Methods
+### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message)
+### void log([Level](Level.md) level, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) prefix, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) message, StackTraceElement[] stackTraceElements)
