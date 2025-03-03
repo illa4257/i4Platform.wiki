@@ -14,6 +14,6 @@
 ### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) defaultScheme)
 ### i4URI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri)
 ## Methods
-### boolean equals(Object o)
+### boolean equals([Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html) o)
 ### int hashCode()
 ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) toString()
