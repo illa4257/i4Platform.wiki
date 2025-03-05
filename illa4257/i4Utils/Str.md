@@ -9,3 +9,5 @@ package illa4257.i4Utils
 - ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `CHARS_NUMS`
 ## Static Methods
 - ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) encodeURI([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) uri, boolean isQuery)
+- ### [StringBuilder](https://docs.oracle.com/javase/8/docs/api/java/lang/StringBuilder.html) repeat([StringBuilder](https://docs.oracle.com/javase/8/docs/api/java/lang/StringBuilder.html) builder, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) str, int n)
+- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) repeat([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) str, int n)
