@@ -2,7 +2,6 @@ package illa4257.i4Utils.web
 # Class `WebBuilder`
 
 ## Constants
-- ### List `METHODS`
 - ### List `PROTOCOLS`
 ## Properties
 - ### final [SyncVar](SyncVar) `sslSocketFactory`
@@ -20,3 +19,5 @@ package illa4257.i4Utils.web
 - ### [WebSocket](WebSocket) open([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, int maxRedirects)
 - ### [WebSocket](WebSocket) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, byte[] data)
 - ### [WebSocket](WebSocket) send([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) method, [i4URI](i4URI) uri, byte[] data, int maxRedirects)
+- ### InputStream openResource([i4URI](i4URI) uri)
+- ### void addTo([ResourceManager](ResourceManager) mgr)

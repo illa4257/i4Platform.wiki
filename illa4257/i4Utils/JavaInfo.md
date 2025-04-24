@@ -3,6 +3,8 @@ package illa4257.i4Utils
 
 ## Sub classes
 - ### [Distribution](JavaInfo\$Distribution)
+## Constants
+- ### [JavaInfo](JavaInfo) `CURRENT`
 ## Properties
 - ### final int `majorVersion`
 - ### final [Arch](Arch) `arch`

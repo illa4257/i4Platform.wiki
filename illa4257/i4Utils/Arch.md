@@ -5,6 +5,11 @@ package illa4257.i4Utils
 - ### [Arch](Arch) `JVM`
 - ### [Arch](Arch) `REAL`
 ## Properties
+- ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `osVersion`
+Original data
+
+
+
 - ### final [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) `vendor`
 Original data
 
@@ -20,6 +25,7 @@ Original data
 
 
 
+- ### final [SemVer](SemVer) `osVer`
 - ### final boolean `IS_X86_64`
 Architecture
 
@@ -91,4 +97,4 @@ Platform
 
 
 ## Constructors
-- ### Arch([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osName, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor)
+- ### Arch([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osName, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osVersion, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor)

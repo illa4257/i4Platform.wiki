@@ -1,6 +1,8 @@
 package illa4257.i4Utils.web
 # Class `WebSocket`
 
+## Constants
+- ### ConcurrentHashMap `compressors`
 ## Properties
 - ### final boolean `isServer`
 - ### int `responseCode`
@@ -14,4 +16,4 @@ package illa4257.i4Utils.web
 - ### WebSocket([WebStream](WebStream) stream, boolean isServer)
 ## Methods
 - ### void readData()
-- ### [WebInputStream](WebInputStream) getInputStream()
+- ### InputStream getInputStream()
