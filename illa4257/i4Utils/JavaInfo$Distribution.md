@@ -11,6 +11,11 @@ AdoptOpenJDK
 
 
 
+- ### `CHEERPJ`
+CheerpJ
+
+
+
 - ### `GRAALVM`
 GraalVM
 

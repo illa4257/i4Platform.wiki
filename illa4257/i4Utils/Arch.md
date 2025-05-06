@@ -56,6 +56,11 @@ Architecture
 
 
 
+- ### final boolean `IS_CHEERPJ`
+Architecture
+
+
+
 - ### final boolean `IS_64BIT`
 CPU bits
 
@@ -86,6 +91,11 @@ Operating System
 
 
 
+- ### final boolean `IS_WEB`
+Platform
+
+
+
 - ### final boolean `IS_MOBILE`
 Platform
 
@@ -98,3 +108,5 @@ Platform
 
 ## Constructors
 - ### Arch([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osName, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) osVersion, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor)
+## Static Methods
+- ### [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) wmicGet([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) group, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) property)

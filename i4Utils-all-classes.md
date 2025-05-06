@@ -1,6 +1,5 @@
 # All classes
 - ### [Str](Str)
-- ### ~~[DBusThemeDetector](DBusThemeDetector)~~
 - ### [SwappableQueue](SwappableQueue)
 - ### [PagedTmpList](PagedTmpList)
 - ### [PrintStreamLogHandler](PrintStreamLogHandler)
@@ -10,6 +9,7 @@
 	- [ArrayState](FastList\$ArrayState)
 	- [AddState](FastList\$AddState)
 	- [RemoveByIndexState](FastList\$RemoveByIndexState)
+- ### [AndroidLogger](AndroidLogger)
 - ### [SemVer](SemVer)
 	- [ReleaseType](SemVer\$ReleaseType)
 - ### [ResourceManager](ResourceManager)
@@ -21,7 +21,7 @@
 - ### [MultiSocket](MultiSocket)
 - ### [SyncVar](SyncVar)
 - ### [DynList](DynList)
-- ### ~~[IThemeDetector](IThemeDetector)~~
+- ### [ILogHandler](ILogHandler)
 - ### [Provider](Provider)
 - ### [i4Logger](i4Logger)
 - ### [MultiSocketFactory](MultiSocketFactory)
@@ -42,8 +42,6 @@
 - ### [I4EOutputStream](I4EOutputStream)
 - ### [JavaInfo](JavaInfo)
 	- [Distribution](JavaInfo\$Distribution)
-- ### [OS](OS)
-	- ~~[Theme](OS\$Theme)~~
 - ### [AnsiColoredPrintStreamLogHandler](AnsiColoredPrintStreamLogHandler)
 - ### [WebStream](WebStream)
 - ### [LogHandler](LogHandler)
@@ -52,4 +50,5 @@
 - ### [ClassLoaderResourceProvider](ClassLoaderResourceProvider)
 - ### [SubResourceProvider](SubResourceProvider)
 - ### [FuncIOEx](FuncIOEx)
+- ### [FilterHandler](FilterHandler)
 - ### [ResourceProvider](ResourceProvider)

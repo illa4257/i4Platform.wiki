@@ -14,5 +14,6 @@ package illa4257.i4Utils
 ## Constructors
 - ### JavaInfo(int majorVersion, [Arch](Arch) arch, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) pathSeparator, File path, [Distribution](JavaInfo\$Distribution) distribution)
 ## Static Methods
-- ### [Distribution](JavaInfo\$Distribution) getDistribution([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendorVersion, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) runtimeName)
+- ### [Distribution](JavaInfo\$Distribution) getDistribution([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendor, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) vendorVersion, [String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) runtimeName, [Arch](Arch) arch)
+- ### int getMajor([String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html) version)
 - ### [JavaInfo](JavaInfo) check(File java)
